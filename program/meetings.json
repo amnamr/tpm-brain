@@ -1,0 +1,37 @@
+[
+ {
+  "id": "M1",
+  "at": "2026-10-05T09:30",
+  "who": "Notes",
+  "where": "Kickoff notes",
+  "text": "Decided to launch to 10% of customers on October 30. Dana approved the plan."
+ },
+ {
+  "id": "M2",
+  "at": "2026-10-08T10:30",
+  "who": "Notes",
+  "where": "Weekly sync notes",
+  "text": "Agreed to add SPR-8, the thumbs up button. Someone needs to write the data retention doc before the privacy review."
+ },
+ {
+  "id": "M3",
+  "at": "2026-10-15T10:30",
+  "who": "Notes",
+  "where": "Weekly sync notes",
+  "text": "Agreed to move SPR-3 to October 22. Somebody should write the script for handoff calls."
+ },
+ {
+  "id": "M4",
+  "at": "2026-10-19T11:00",
+  "who": "Notes",
+  "where": "Launch planning notes",
+  "text": "Dana needs to pick the backup launch date by October 22."
+ },
+ {
+  "id": "M5",
+  "at": "2026-10-22T10:30",
+  "who": "Notes",
+  "where": "Weekly sync notes",
+  "text": "Decided to review launch readiness on Monday."
+ }
+]

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TPM Brain by Aaiman Aamir</title>
+<meta name="description" content="My TPM habits, turned into an agent. It spots what doesn't add up, lays out the tradeoffs, and drafts the update. I make the call.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top">
+  <a class="logo" href="#today">TPM Brain</a>
+  <nav aria-label="Main" id="nav"></nav>
+  <a class="code" href="https://github.com/amnamr/tpm-brain">Code</a>
+</header>
+<section class="deck" aria-label="Launch">
+  <div class="deck-top">
+    <div><p class="pitch">My TPM habits, turned into an agent. It spots what doesn't add up, lays out the tradeoffs, and drafts the update. I make the call. Here it's running the launch of Sprout, a made-up AI helper for a plant shop.</p><h1 id="headline"></h1></div>
+    <div class="clock"><button id="prev" aria-label="Previous day">‹</button><label class="sr" for="day">Day</label><select id="day"></select><button id="next" aria-label="Next day">›</button></div>
+  </div>
+  <div class="track" id="track" role="img"></div>
+</section>
+<main id="view" tabindex="-1"></main>
+<footer><p>Sprout, Fernway, and everyone in it are made up. Made by Aaiman Aamir with Claude.</p></footer>
+<p class="toast" id="toast" role="status" hidden></p>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>

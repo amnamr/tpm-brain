@@ -1,0 +1,43 @@
+# When TPM Brain does things. Times are local. It drafts. You send.
+
+[[job]]
+name = "Morning brief"
+days = ["mon", "tue", "wed", "thu", "fri"]
+at = "08:30"
+draft = "morning"
+for = "You"
+
+[[job]]
+name = "Follow-ups"
+days = ["mon", "tue", "wed", "thu", "fri"]
+at = "16:30"
+draft = "nudges"
+for = "People who owe something"
+
+[[job]]
+name = "Week ahead"
+days = ["mon"]
+at = "09:00"
+draft = "team"
+for = "Juniors and the team"
+
+[[job]]
+name = "Risk check"
+days = ["wed"]
+at = "10:00"
+draft = "leads"
+for = "Leads"
+
+[[job]]
+name = "Director update"
+days = ["thu"]
+at = "14:00"
+draft = "director"
+for = "Dana"
+
+[[job]]
+name = "Was I right?"
+days = ["fri"]
+at = "15:00"
+draft = "friday"
+for = "You"

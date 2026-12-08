@@ -1,0 +1,106 @@
+# TPM Brain
+
+My TPM habits, turned into an agent. It spots what doesn't add up, lays out the tradeoffs, and drafts the update. **I make the call.**
+
+**[Try the demo](https://amnamr.github.io/tpm-brain/)**
+
+![The command center, showing a launch that's heading for three days late](docs/images/today.png)
+
+## The problem
+
+Linear says it's on track. Slack says "still waiting on the API keys." An email says they're coming in two weeks. Someone in a meeting said "somebody should chase that," and nobody did.
+
+A summary gives you four summaries. A good TPM says: **we're going to miss the date, the ticket is wrong, and nobody owns the fix.** That's what I wanted to teach an agent to do.
+
+## How it thinks
+
+```mermaid
+flowchart LR
+    A[Slack, email, Linear,<br/>Jira, meeting notes] --> B[Spot what<br/>doesn't match]
+    B --> C[See what<br/>else slips]
+    C --> D[Lay out<br/>the tradeoffs]
+    D --> E{I decide}
+    E --> F[Draft the updates]
+    F --> G{I send}
+    G --> H[Was I right?]
+    H --> B
+```
+
+| It can do alone | It asks me first | It can't do |
+|---|---|---|
+| Add a risk, or change its level | Pick an option | Send anything |
+| Log a decision people made | Approve a message | Change a ticket |
+| Draft a follow-up | | Delete anything |
+
+Every flag links to the message or ticket behind it. If a quote isn't word for word in the source, the flag gets thrown out.
+
+## Same news, different reader
+
+> **Director:** Biggest risk: order lookup. If we do nothing, we launch on Nov 4, 3 working days late. My plan: launch without order lookup. We launch Oct 30.
+
+> **Team:** We're going to launch without order lookup. Sam, please turn it off and tell Marcus when it's off. Why: testing needs three clear days, and the vendor can't give us those. Stuck? Message me by 3pm and I'll help.
+
+My director gets the risk and the plan. Someone new gets the next step, the reason, and when to ask for help. Both get checked against [my voice](voice.md): active, short, and no "circling back."
+
+## It runs on a schedule
+
+| When | What | For |
+|---|---|---|
+| Every weekday, 8:30am | What needs me | Me |
+| Every weekday, 4:30pm | Friendly follow-ups | Whoever owes something |
+| Monday | The week ahead, and why it matters | Juniors and the team |
+| Wednesday | What got better or worse | Leads |
+| Thursday | Biggest risk and my plan | Director |
+| Friday | What I got right and wrong | Me |
+
+Four things skip the line: the launch date is in danger, there's a privacy, legal, or safety problem, a decision is due within a day, or a leader is waiting for an answer.
+
+## How well it works
+
+I hid 15 problems and some decoys in a made-up AI launch, then let it read along one day at a time.
+
+| | Score |
+|---|---|
+| Hidden problems caught | 13 of 15 |
+| Caught the same day | 13 of 13 |
+| Flags that were on the list | 13 of 14 |
+| Drafts that pass my voice check | all of them |
+
+It missed two: an engineer being sarcastic, and two teams who each thought the other was doing the training. Those are the ones a person catches by knowing people. The other flag was a real blocker that cleared up a day later.
+
+Claude and I wrote the story and the rules together, so this shows that it works, not how it'd do on your program. [More on that](docs/DECISIONS.md#how-much-to-trust-the-score).
+
+## Where it comes from
+
+| Where | What I did | What it became here |
+|---|---|---|
+| Instacart | Sorted software patches by risk, so low-risk ones shipped alone and the rest went to a person | What it can do alone, and what needs my yes |
+| Instacart | Cut incident reviews from four weeks to two | Checking whether it was right every Friday |
+| Wysdom | Ran readiness gates and executive readouts for AI launches | The tradeoff brief and the director update |
+| Microsoft | Worked on getting learners into Azure with fewer steps | Plain next steps for people who are new |
+
+This is a personal project. None of these companies used it, and nothing from them is in it.
+
+## Run it
+
+You need Python 3.11 or newer. There's nothing else to install.
+
+```bash
+git clone https://github.com/amnamr/tpm-brain && cd tpm-brain
+python3 -m brain today
+python3 -m brain decide cut "The date matters more than this feature"
+python3 -m brain --now 2026-10-22T16:30 today     # skip ahead
+python3 -m evals.run                               # see the scores
+```
+
+To use your own program, export it into a folder that looks like [`program/`](program/), then add `--folder your-folder`. To put it on a schedule, run `python3 -m brain --folder your-folder tick` every 15 minutes with cron.
+
+## What's next
+
+- [x] **V1:** reads exports, spots conflicts, weighs options, drafts, and keeps score
+- [ ] **Live Slack, Linear, and Jira**, starting read-only
+- [ ] **Reading with Claude.** It's built (`--claude`), but it hasn't proven it beats the rules yet
+- [ ] **A launch go/no-go page**
+- [ ] **Learning from my edits** to the drafts
+
+I set the direction and the decisions, and Claude wrote the code. [MIT license](LICENSE), with the [font under the OFL](site/fonts/OFL.txt).

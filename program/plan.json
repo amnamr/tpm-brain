@@ -1,0 +1,136 @@
+{
+ "name": "Sprout",
+ "about": "Fernway, a made-up plant shop, is launching an AI help assistant called Sprout.",
+ "kickoff": "2026-10-05",
+ "launch": "2026-10-30",
+ "items": [
+  {
+   "id": "SPR-1",
+   "name": "Order lookup",
+   "days": 2,
+   "needs": [],
+   "due": "2026-10-16",
+   "words": [
+    "order lookup",
+    "larkline",
+    "api keys"
+   ],
+   "cut": {
+    "name": "Launch without order lookup",
+    "gives": "Customers check orders on the website for now",
+    "who": "Support, customers",
+    "risk": "More questions for Support that week",
+    "undo": "Easy"
+   },
+   "backup": {
+    "name": "Use a nightly order file",
+    "days": 3,
+    "gives": "Order info up to a day old",
+    "who": "Sam, Marcus",
+    "risk": "Customers see old order info",
+    "undo": "Some work"
+   }
+  },
+  {
+   "id": "SPR-2",
+   "name": "Answer quality",
+   "days": 3,
+   "needs": [],
+   "due": "2026-10-21",
+   "words": [
+    "evals",
+    "answer quality",
+    "accuracy"
+   ],
+   "cut": {
+    "name": "Launch with plant care answers off",
+    "gives": "Sprout only answers shipping and returns",
+    "who": "Priya, customers",
+    "risk": "Sprout feels less useful",
+    "undo": "Easy"
+   }
+  },
+  {
+   "id": "SPR-3",
+   "name": "Handoff to a person",
+   "days": 3,
+   "needs": [],
+   "due": "2026-10-20",
+   "words": [
+    "handoff"
+   ]
+  },
+  {
+   "id": "SPR-4",
+   "name": "Chat design",
+   "days": 3,
+   "needs": [],
+   "due": "2026-10-14",
+   "words": [
+    "designs",
+    "icons"
+   ]
+  },
+  {
+   "id": "SPR-5",
+   "name": "Full testing",
+   "days": 3,
+   "needs": [
+    "SPR-1",
+    "SPR-2",
+    "SPR-3",
+    "SPR-4"
+   ],
+   "due": "2026-10-27",
+   "words": [
+    "full testing"
+   ]
+  },
+  {
+   "id": "OPS-1",
+   "name": "Privacy review",
+   "days": 3,
+   "needs": [],
+   "due": "2026-10-19",
+   "words": [
+    "privacy review",
+    "retention"
+   ]
+  },
+  {
+   "id": "OPS-2",
+   "name": "Support training",
+   "days": 3,
+   "needs": [
+    "SPR-4"
+   ],
+   "due": "2026-10-26",
+   "words": [
+    "support training"
+   ]
+  },
+  {
+   "id": "OPS-3",
+   "name": "Launch email",
+   "days": 1,
+   "needs": [],
+   "due": "2026-10-28",
+   "words": [
+    "launch email"
+   ]
+  },
+  {
+   "id": "GO",
+   "name": "Launch",
+   "days": 2,
+   "needs": [
+    "SPR-5",
+    "OPS-1",
+    "OPS-2",
+    "OPS-3"
+   ],
+   "due": "2026-10-30",
+   "words": []
+  }
+ ]
+}

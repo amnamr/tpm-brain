@@ -1,0 +1,52 @@
+[
+ {
+  "name": "Aaiman",
+  "role": "Program manager",
+  "kind": "you"
+ },
+ {
+  "name": "Dana",
+  "role": "Director",
+  "kind": "leader"
+ },
+ {
+  "name": "Marcus",
+  "role": "Engineering lead",
+  "kind": "lead"
+ },
+ {
+  "name": "Priya",
+  "role": "AI engineer",
+  "kind": "team"
+ },
+ {
+  "name": "Sam",
+  "role": "Junior engineer",
+  "kind": "junior"
+ },
+ {
+  "name": "Lucia",
+  "role": "Designer",
+  "kind": "team"
+ },
+ {
+  "name": "Noor",
+  "role": "Privacy counsel",
+  "kind": "lead"
+ },
+ {
+  "name": "Ben",
+  "role": "Support lead",
+  "kind": "lead"
+ },
+ {
+  "name": "Ravi",
+  "role": "Marketing",
+  "kind": "team"
+ },
+ {
+  "name": "Ivy",
+  "role": "Larkline, our vendor",
+  "kind": "vendor"
+ }
+]

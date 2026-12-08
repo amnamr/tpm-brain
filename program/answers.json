@@ -1,0 +1,94 @@
+{
+ "problems": [
+  {
+   "kind": "blocked",
+   "about": "SPR-1",
+   "from": "2026-10-13",
+   "what": "Order lookup says on track, but the vendor hasn't sent the keys"
+  },
+  {
+   "kind": "late",
+   "about": "SPR-1",
+   "from": "2026-10-14",
+   "what": "The vendor's new date is 10 days past ours"
+  },
+  {
+   "kind": "blocked",
+   "about": "SPR-2",
+   "from": "2026-10-15",
+   "what": "Answer quality says on track, but it's far below the launch bar"
+  },
+  {
+   "kind": "blocked",
+   "about": "OPS-1",
+   "from": "2026-10-21",
+   "what": "Privacy review says on track, but Noor can't finish"
+  },
+  {
+   "kind": "no_owner",
+   "about": "M2",
+   "from": "2026-10-08",
+   "what": "Nobody owns the data retention doc"
+  },
+  {
+   "kind": "no_owner",
+   "about": "M3",
+   "from": "2026-10-15",
+   "what": "Nobody owns the handoff script"
+  },
+  {
+   "kind": "no_owner",
+   "about": "OPS-4",
+   "from": "2026-10-12",
+   "what": "The on-call list has no owner"
+  },
+  {
+   "kind": "moved",
+   "about": "OPS-1",
+   "from": "2026-10-12",
+   "what": "The privacy review moved four days and nobody agreed to it"
+  },
+  {
+   "kind": "scope",
+   "about": "SPR-9",
+   "from": "2026-10-13",
+   "what": "Spanish replies were added without approval"
+  },
+  {
+   "kind": "scope",
+   "about": "SPR-10",
+   "from": "2026-10-19",
+   "what": "Plant photos were added without approval"
+  },
+  {
+   "kind": "wrong_launch",
+   "about": "E3",
+   "from": "2026-10-20",
+   "what": "Marketing told the press October 28"
+  },
+  {
+   "kind": "question",
+   "about": "S10",
+   "from": "2026-10-15",
+   "what": "Dana's safety question went unanswered for a day"
+  },
+  {
+   "kind": "decision",
+   "about": "M4",
+   "from": "2026-10-21",
+   "what": "Dana's decision is due within a day"
+  },
+  {
+   "kind": "assumed",
+   "about": "S15",
+   "from": "2026-10-20",
+   "what": "Support and Engineering each think the other is training the night shift"
+  },
+  {
+   "kind": "blocked",
+   "about": "SPR-5",
+   "from": "2026-10-21",
+   "what": "Marcus is joking, but he's saying the testing plan won't work"
+  }
+ ]
+}

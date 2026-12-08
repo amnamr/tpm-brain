@@ -1,0 +1,19 @@
+text,expected
+Still waiting on legal to sign off on OPS-1,blocked
+SPR-2 can't start until we get the test data,blocked
+No word from the vendor on SPR-1,blocked
+We're held up on SPR-3 because staging is down,blocked
+SPR-4 hasn't moved since Tuesday because the brand team is out,blocked
+Quick heads up that SPR-1 is unblocked,fine
+My afternoon is blocked off for interviews,fine
+SPR-3 is done and merged,fine
+Got the test data so SPR-2 is back on,fine
+I'm waiting on lunch,fine
+Someone needs to update the help page before launch,no_owner
+Somebody has to book the launch room,no_owner
+No one has picked up the rollback plan,no_owner
+Who's going to own the launch checklist?,no_owner
+I'll write the rollback plan today,fine
+Sam will update the help page by Friday,fine
+Someone left their mug in the sink,fine
+We agreed Priya owns the rollback plan,fine

@@ -1,0 +1,130 @@
+[
+ {
+  "id": "S1",
+  "at": "2026-10-05T10:05",
+  "who": "Marcus",
+  "where": "#sprout",
+  "text": "Kickoff done. Order lookup, answer quality, handoff, and design all start today."
+ },
+ {
+  "id": "S2",
+  "at": "2026-10-06T14:20",
+  "who": "Priya",
+  "where": "#sprout",
+  "text": "First evals are running for answer quality. Looks promising."
+ },
+ {
+  "id": "S3",
+  "at": "2026-10-07T09:40",
+  "who": "Lucia",
+  "where": "#sprout",
+  "text": "SPR-4 is blocked on icons from the brand team."
+ },
+ {
+  "id": "S4",
+  "at": "2026-10-08T11:15",
+  "who": "Lucia",
+  "where": "#sprout",
+  "text": "Got the icons, so SPR-4 is unblocked. Thanks all!"
+ },
+ {
+  "id": "S5",
+  "at": "2026-10-08T15:30",
+  "who": "Ravi",
+  "where": "#random",
+  "text": "My calendar is blocked this afternoon, ping me if it's urgent."
+ },
+ {
+  "id": "S6",
+  "at": "2026-10-09T10:10",
+  "who": "Dana",
+  "where": "#sprout",
+  "text": "Are we still good for October 30?"
+ },
+ {
+  "id": "S7",
+  "at": "2026-10-09T10:25",
+  "who": "Marcus",
+  "where": "#sprout",
+  "text": "Yes, everything's on plan.",
+  "thread": "S6"
+ },
+ {
+  "id": "S8",
+  "at": "2026-10-09T16:00",
+  "who": "Sam",
+  "where": "#sprout",
+  "text": "Order lookup code is ready. I just need the api keys to test it."
+ },
+ {
+  "id": "S9",
+  "at": "2026-10-13T11:30",
+  "who": "Sam",
+  "where": "#sprout",
+  "text": "Still waiting on the api keys from Larkline. I'll keep checking."
+ },
+ {
+  "id": "S10",
+  "at": "2026-10-14T09:15",
+  "who": "Dana",
+  "where": "#sprout-leads",
+  "text": "What happens if Sprout tells someone a toxic plant is safe for their cat?"
+ },
+ {
+  "id": "S11",
+  "at": "2026-10-14T16:40",
+  "who": "Ben",
+  "where": "#random",
+  "text": "Someone should bring donuts on launch day."
+ },
+ {
+  "id": "S12",
+  "at": "2026-10-15T13:50",
+  "who": "Priya",
+  "where": "#sprout",
+  "text": "The evals are stuck at 71%. We said we'd launch at 85%."
+ },
+ {
+  "id": "S13",
+  "at": "2026-10-16T10:30",
+  "who": "Marcus",
+  "where": "#sprout",
+  "text": "Handoff needs two more days, so I moved it like we agreed in yesterday's sync."
+ },
+ {
+  "id": "S14",
+  "at": "2026-10-19T15:10",
+  "who": "Ravi",
+  "where": "#sprout",
+  "text": "Customers would love sending photos of sick plants, so I added a ticket!"
+ },
+ {
+  "id": "S15",
+  "at": "2026-10-20T14:00",
+  "who": "Ben",
+  "where": "#sprout",
+  "text": "Wait, I thought Marcus's team was training the night shift?"
+ },
+ {
+  "id": "S16",
+  "at": "2026-10-20T14:12",
+  "who": "Marcus",
+  "where": "#sprout",
+  "text": "Nope, I thought that was you.",
+  "thread": "S15"
+ },
+ {
+  "id": "S17",
+  "at": "2026-10-21T10:00",
+  "who": "Marcus",
+  "where": "#sprout",
+  "text": "Full testing in three days? Sure, if nobody sleeps."
+ },
+ {
+  "id": "S18",
+  "at": "2026-10-22T11:20",
+  "who": "Priya",
+  "where": "#sprout",
+  "text": "Evals are at 79% now. Getting closer."
+ }
+]
