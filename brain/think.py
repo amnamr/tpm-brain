@@ -45,7 +45,7 @@ def snapshot(now: datetime, folder: Path = load.SAMPLE, read=reader.read, picked
     for f in found:
         f["stale"] = sorted({x["tool"] for x in f["proof"]} & old_news)
     extra = {"feeds": feeds, "feed": sources.feed(p, claims, found), "upcoming": meetings.upcoming(p, found), "recent": meetings.recent(p, claims), "people": people.view(p, found, claims, owed), "promises": owed, "plan": plan}
-    return {**extra, "now": now, "program": p, "launch": p["launch"], "likely": likely, "findings": found, "brief": brief, "picked": picked, "changes": changes, "decisions": decisions, "rejected": rejected}
+    return {**extra, "now": now, "program": p, "launch": p["launch"], "likely": likely, "findings": found, "brief": brief, "picked": picked, "changes": changes, "decisions": decisions, "rejected": rejected, "starts": starts}
 
 
 def replay(until: datetime, folder: Path = load.SAMPLE, read=reader.read) -> list[dict]:

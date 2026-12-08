@@ -133,6 +133,20913 @@ const BRAIN = {
 "you"
 ],
 "total": 18,
+"portfolio": {
+"programs": [
+{
+"id": "sprout",
+"name": "Sprout",
+"what": "The AI help assistant",
+"fixed": false,
+"stakes": "Dana told the board October 30",
+"launch": "2026-10-30",
+"go": "GO"
+},
+{
+"id": "compost",
+"name": "Compost",
+"what": "Deleting old customer data",
+"fixed": true,
+"stakes": "It's a legal deadline, so it can't move",
+"launch": "2026-11-06",
+"go": "CMP-GO"
+},
+{
+"id": "harvest",
+"name": "Harvest",
+"what": "The holiday gift shop",
+"fixed": false,
+"stakes": "The holiday ads start November 12",
+"launch": "2026-11-12",
+"go": "HRV-GO"
+}
+],
+"days": [
+{
+"title": "All three launches are on track.",
+"why": "Everyone has room to finish what they own.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "All three land on time.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Nothing"
+],
+"ok": false,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 0,
+"steps": 1
+},
+{
+"title": "All three launches are on track.",
+"why": "Everyone has room to finish what they own.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "All three land on time.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Nothing"
+],
+"ok": false,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 0,
+"steps": 1
+},
+{
+"title": "All three launches are on track.",
+"why": "Everyone has room to finish what they own.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "All three land on time.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Nothing"
+],
+"ok": false,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 0,
+"steps": 1
+},
+{
+"title": "All three launches are on track.",
+"why": "Everyone has room to finish what they own.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "All three land on time.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Nothing"
+],
+"ok": false,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 0,
+"steps": 1
+},
+{
+"title": "All three launches are on track.",
+"why": "Everyone has room to finish what they own.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "All three land on time.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Nothing"
+],
+"ok": false,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 0,
+"steps": 1
+},
+{
+"title": "All three launches are on track.",
+"why": "Everyone has room to finish what they own.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "All three land on time.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Nothing"
+],
+"ok": false,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 0,
+"steps": 1
+},
+{
+"title": "All three launches are on track.",
+"why": "Everyone has room to finish what they own.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "All three land on time.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Nothing"
+],
+"ok": false,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "SPR-4",
+"name": "Chat design",
+"program": "sprout",
+"who": "Lucia",
+"start": "2026-10-09",
+"end": "2026-10-14"
+},
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-16"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 0,
+"steps": 1
+},
+{
+"title": "All three launches are late for the same reason.",
+"why": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 3,
+"compost": 3,
+"harvest": 3
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-11",
+"harvest": "2026-11-17"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-05",
+"end": "2026-11-10"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-05",
+"end": "2026-11-09"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-10",
+"end": "2026-11-13"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Sprout is 3 days late. Compost is 3 days late. Harvest is 3 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Harvest is 2 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 3 days late. Harvest is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 3 days late. Harvest is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+],
+"breaks": {
+"day": 11,
+"what": "Your plan stopped working. Compost is 1 day late. Harvest is 1 day late.",
+"news": [
+{
+"at": "2026-10-20T11:40:00",
+"item": "CMP-3",
+"days": 5,
+"who": "Marcus",
+"tool": "Slack",
+"where": "#compost",
+"quote": "We found two more places with old customer data. The delete job is more like 5 days now."
+}
+],
+"title": "Two of three launches are late for the same reason.",
+"why": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost's delete job needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Launch Sprout without order lookup. Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Compost is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Launch Sprout without order lookup. Priya takes Compost's delete job from Marcus",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Launch Sprout without order lookup. Sam takes Compost's delete job from Marcus",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Sam takes Compost's delete job from Marcus",
+"saw": "No. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Launch Sprout without order lookup. Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Launch Sprout without order lookup. Priya takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Launch Sprout without order lookup. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Launch Sprout without order lookup. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost is 2 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"cut",
+"SPR-1"
+],
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Launch Sprout without order lookup. Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Launch Sprout without order lookup",
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Launch Sprout without order lookup\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "none",
+"moves": [
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Keep the plan as it is",
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Compost moves to Nov 9",
+"Harvest moves to Nov 13"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Compost is 1 day late. Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Launch Sprout without order lookup"
+],
+"messages": []
+}
+],
+"tried": 17,
+"steps": 30
+}
+},
+{
+"id": "B",
+"moves": [
+[
+"backup",
+"SPR-1"
+]
+],
+"name": "Use a nightly order file for Sprout",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Order info up to a day old"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Use a nightly order file for Sprout"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Use a nightly order file for Sprout\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: order info up to a day old.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we use a nightly order file for Sprout. What do you need from me to make that work?"
+}
+],
+"breaks": {
+"day": 11,
+"what": "Your plan stopped working. Compost is 1 day late. Harvest is 1 day late.",
+"news": [
+{
+"at": "2026-10-20T11:40:00",
+"item": "CMP-3",
+"days": 5,
+"who": "Marcus",
+"tool": "Slack",
+"where": "#compost",
+"quote": "We found two more places with old customer data. The delete job is more like 5 days now."
+}
+],
+"title": "Two of three launches are late for the same reason.",
+"why": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost's delete job needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Use a nightly order file for Sprout. Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Compost is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Use a nightly order file for Sprout. Sam takes Compost's delete job from Marcus",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Sam takes Compost's delete job from Marcus",
+"saw": "No. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Use a nightly order file for Sprout. Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Use a nightly order file for Sprout. Priya takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Use a nightly order file for Sprout. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Use a nightly order file for Sprout. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"backup",
+"SPR-1"
+],
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Order info up to a day old",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Use a nightly order file for Sprout",
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Use a nightly order file for Sprout\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: order info up to a day old; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we use a nightly order file for Sprout. What do you need from me to make that work?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "none",
+"moves": [
+[
+"backup",
+"SPR-1"
+]
+],
+"name": "Keep the plan as it is",
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Order info up to a day old",
+"Compost moves to Nov 9",
+"Harvest moves to Nov 13"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Compost is 1 day late. Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Use a nightly order file for Sprout"
+],
+"messages": []
+}
+],
+"tried": 17,
+"steps": 30
+}
+},
+{
+"id": "C",
+"moves": [
+[
+"first",
+"CMP-3",
+"SPR-5"
+]
+],
+"name": "Marcus does Compost's delete job before Sprout's full testing",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Marcus does Compost's delete job before Sprout's full testing"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Marcus does Compost's delete job before Sprout's full testing\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4.\n\nAny concerns?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, could you do Compost's delete job before Sprout's full testing? It helps us land more of our dates. What would make that hard?"
+}
+],
+"breaks": {
+"day": 11,
+"what": "Your plan stopped working. Sprout is 4 days late. Harvest is 1 day late.",
+"news": [
+{
+"at": "2026-10-20T11:40:00",
+"item": "CMP-3",
+"days": 5,
+"who": "Marcus",
+"tool": "Slack",
+"where": "#compost",
+"quote": "We found two more places with old customer data. The delete job is more like 5 days now."
+}
+],
+"title": "Two of three launches are late for the same reason.",
+"why": "Marcus is already on Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Sprout's full testing. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 4,
+"compost": 0,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-11-05",
+"compost": "2026-11-06",
+"harvest": "2026-11-13"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-29"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-29",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Marcus is already on Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Marcus is already on Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Sprout's full testing. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Marcus does Harvest's gift checkout before Sprout's full testing",
+"saw": "Sprout is 7 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Sprout's full testing from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Sprout's full testing from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Compost's delete job from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Compost's delete job from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 4 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 4 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 4 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 4 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost is 2 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+],
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus",
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+]
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "none",
+"moves": [
+[
+"first",
+"CMP-3",
+"SPR-5"
+]
+],
+"name": "Keep the plan as it is",
+"late": {
+"sprout": 4,
+"compost": 0,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-11-05",
+"compost": "2026-11-06",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Sprout moves to Nov 5",
+"Harvest moves to Nov 13"
+],
+"ok": false,
+"no": [],
+"result": "Sprout is 4 days late. Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-29"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-29",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Marcus does Compost's delete job before Sprout's full testing"
+],
+"messages": []
+}
+],
+"tried": 17,
+"steps": 32
+}
+},
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 3,
+"compost": 3,
+"harvest": 3
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-11",
+"harvest": "2026-11-17"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Compost moves to Nov 11",
+"Harvest moves to Nov 17"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Sprout is 3 days late. Compost is 3 days late. Harvest is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-05",
+"end": "2026-11-10"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-05",
+"end": "2026-11-09"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-10",
+"end": "2026-11-13"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 12,
+"steps": 27
+},
+{
+"title": "All three launches are late for the same reason.",
+"why": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 3,
+"compost": 3,
+"harvest": 3
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-11",
+"harvest": "2026-11-17"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-05",
+"end": "2026-11-10"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-05",
+"end": "2026-11-09"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-10",
+"end": "2026-11-13"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Sprout is 3 days late. Compost is 3 days late. Harvest is 3 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Harvest is 2 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 3 days late. Harvest is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 3 days late. Harvest is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+],
+"breaks": {
+"day": 11,
+"what": "Your plan stopped working. Compost is 1 day late. Harvest is 1 day late.",
+"news": [
+{
+"at": "2026-10-20T11:40:00",
+"item": "CMP-3",
+"days": 5,
+"who": "Marcus",
+"tool": "Slack",
+"where": "#compost",
+"quote": "We found two more places with old customer data. The delete job is more like 5 days now."
+}
+],
+"title": "Two of three launches are late for the same reason.",
+"why": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost's delete job needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Launch Sprout without order lookup. Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Compost is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Launch Sprout without order lookup. Priya takes Compost's delete job from Marcus",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Launch Sprout without order lookup. Sam takes Compost's delete job from Marcus",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Sam takes Compost's delete job from Marcus",
+"saw": "No. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Launch Sprout without order lookup. Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Launch Sprout without order lookup. Priya takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Launch Sprout without order lookup. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Launch Sprout without order lookup. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost is 2 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"cut",
+"SPR-1"
+],
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Launch Sprout without order lookup. Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Launch Sprout without order lookup",
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Launch Sprout without order lookup\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "none",
+"moves": [
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Keep the plan as it is",
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Compost moves to Nov 9",
+"Harvest moves to Nov 13"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Compost is 1 day late. Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Launch Sprout without order lookup"
+],
+"messages": []
+}
+],
+"tried": 17,
+"steps": 30
+}
+},
+{
+"id": "B",
+"moves": [
+[
+"backup",
+"SPR-1"
+]
+],
+"name": "Use a nightly order file for Sprout",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Order info up to a day old"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-20",
+"end": "2026-10-23"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Use a nightly order file for Sprout"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Use a nightly order file for Sprout\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: order info up to a day old.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we use a nightly order file for Sprout. What do you need from me to make that work?"
+}
+],
+"breaks": {
+"day": 11,
+"what": "Your plan stopped working. Compost is 1 day late. Harvest is 1 day late.",
+"news": [
+{
+"at": "2026-10-20T11:40:00",
+"item": "CMP-3",
+"days": 5,
+"who": "Marcus",
+"tool": "Slack",
+"where": "#compost",
+"quote": "We found two more places with old customer data. The delete job is more like 5 days now."
+}
+],
+"title": "Two of three launches are late for the same reason.",
+"why": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-20",
+"end": "2026-10-23"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost's delete job needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Use a nightly order file for Sprout. Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Compost is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus",
+"saw": "Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Use a nightly order file for Sprout. Sam takes Compost's delete job from Marcus",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Sam takes Compost's delete job from Marcus",
+"saw": "No. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Use a nightly order file for Sprout. Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Use a nightly order file for Sprout. Priya takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Use a nightly order file for Sprout. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Use a nightly order file for Sprout. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus",
+"saw": "Sam can't get to Compost's old data search. That holds up Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Priya from Harvest's gift finder. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam does Compost's old data search before Sprout's order lookup?",
+"plan": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus. Sam does Compost's old data search before Sprout's order lookup",
+"saw": "Sprout is 3 days late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus. Sam does Compost's old data search before Sprout's order lookup",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Harvest without the gift finder?",
+"plan": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus. Launch Harvest without the gift finder",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus. Launch Harvest without the gift finder",
+"saw": "Passes every rule.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"backup",
+"SPR-1"
+],
+[
+"hand",
+"CMP-3",
+"Priya"
+],
+[
+"cut",
+"HRV-2"
+]
+],
+"name": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus. Launch Harvest without the gift finder",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Order info up to a day old",
+"Shoppers browse for gifts themselves",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-20",
+"end": "2026-10-23"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-23",
+"end": "2026-11-02"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Use a nightly order file for Sprout",
+"Priya takes Compost's delete job from Marcus",
+"Launch Harvest without the gift finder"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Use a nightly order file for Sprout\n- Priya takes Compost's delete job from Marcus\n- Launch Harvest without the gift finder\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: order info up to a day old; shoppers browse for gifts themselves; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we use a nightly order file for Sprout. What do you need from me to make that work?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, here's the new plan: we launch Harvest without the gift finder. What do you need from me to make that work?"
+}
+]
+},
+{
+"id": "B",
+"moves": [
+[
+"backup",
+"SPR-1"
+],
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Order info up to a day old",
+"Harvest moves to Nov 13",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-20",
+"end": "2026-10-23"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-23",
+"end": "2026-11-02"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-11-02",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Use a nightly order file for Sprout",
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Use a nightly order file for Sprout\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 13, 1 day late.\n\nWhat we give up: order info up to a day old; Harvest moves to Nov 13; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we use a nightly order file for Sprout. What do you need from me to make that work?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "C",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "none",
+"moves": [
+[
+"backup",
+"SPR-1"
+]
+],
+"name": "Keep the plan as it is",
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Order info up to a day old",
+"Compost moves to Nov 9",
+"Harvest moves to Nov 13"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Compost is 1 day late. Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-20",
+"end": "2026-10-23"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Use a nightly order file for Sprout"
+],
+"messages": []
+}
+],
+"tried": 19,
+"steps": 34
+}
+},
+{
+"id": "C",
+"moves": [
+[
+"first",
+"CMP-3",
+"SPR-5"
+]
+],
+"name": "Marcus does Compost's delete job before Sprout's full testing",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Marcus does Compost's delete job before Sprout's full testing"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Marcus does Compost's delete job before Sprout's full testing\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4.\n\nAny concerns?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, could you do Compost's delete job before Sprout's full testing? It helps us land more of our dates. What would make that hard?"
+}
+],
+"breaks": {
+"day": 11,
+"what": "Your plan stopped working. Sprout is 4 days late. Harvest is 1 day late.",
+"news": [
+{
+"at": "2026-10-20T11:40:00",
+"item": "CMP-3",
+"days": 5,
+"who": "Marcus",
+"tool": "Slack",
+"where": "#compost",
+"quote": "We found two more places with old customer data. The delete job is more like 5 days now."
+}
+],
+"title": "Two of three launches are late for the same reason.",
+"why": "Marcus is already on Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Sprout's full testing. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 4,
+"compost": 0,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-11-05",
+"compost": "2026-11-06",
+"harvest": "2026-11-13"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-29"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-29",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Marcus is already on Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Marcus is already on Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Sprout's full testing. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Marcus does Harvest's gift checkout before Sprout's full testing",
+"saw": "Sprout is 7 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Sprout's full testing from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Sprout's full testing from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Compost's delete job from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Compost's delete job from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 4 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 4 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 4 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 4 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost is 2 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+],
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus",
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+]
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "none",
+"moves": [
+[
+"first",
+"CMP-3",
+"SPR-5"
+]
+],
+"name": "Keep the plan as it is",
+"late": {
+"sprout": 4,
+"compost": 0,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-11-05",
+"compost": "2026-11-06",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Sprout moves to Nov 5",
+"Harvest moves to Nov 13"
+],
+"ok": false,
+"no": [],
+"result": "Sprout is 4 days late. Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-29"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-29",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Marcus does Compost's delete job before Sprout's full testing"
+],
+"messages": []
+}
+],
+"tried": 17,
+"steps": 32
+}
+},
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 3,
+"compost": 3,
+"harvest": 3
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-11",
+"harvest": "2026-11-17"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Compost moves to Nov 11",
+"Harvest moves to Nov 17"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Sprout is 3 days late. Compost is 3 days late. Harvest is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-05",
+"end": "2026-11-10"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-05",
+"end": "2026-11-09"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-10",
+"end": "2026-11-13"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 12,
+"steps": 27
+},
+{
+"title": "All three launches are late for the same reason.",
+"why": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 3,
+"compost": 3,
+"harvest": 3
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-11",
+"harvest": "2026-11-17"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-05",
+"end": "2026-11-10"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-05",
+"end": "2026-11-09"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-10",
+"end": "2026-11-13"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Sprout is 3 days late. Compost is 3 days late. Harvest is 3 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Harvest is 2 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 3 days late. Harvest is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 3 days late. Harvest is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+],
+"breaks": {
+"day": 11,
+"what": "Your plan stopped working. Compost is 1 day late. Harvest is 1 day late.",
+"news": [
+{
+"at": "2026-10-20T11:40:00",
+"item": "CMP-3",
+"days": 5,
+"who": "Marcus",
+"tool": "Slack",
+"where": "#compost",
+"quote": "We found two more places with old customer data. The delete job is more like 5 days now."
+}
+],
+"title": "Two of three launches are late for the same reason.",
+"why": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost's delete job needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Launch Sprout without order lookup. Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Compost is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Launch Sprout without order lookup. Priya takes Compost's delete job from Marcus",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Launch Sprout without order lookup. Sam takes Compost's delete job from Marcus",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Sam takes Compost's delete job from Marcus",
+"saw": "No. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Launch Sprout without order lookup. Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Launch Sprout without order lookup. Priya takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Launch Sprout without order lookup. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Launch Sprout without order lookup. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost is 2 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"cut",
+"SPR-1"
+],
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Launch Sprout without order lookup. Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Launch Sprout without order lookup",
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Launch Sprout without order lookup\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "none",
+"moves": [
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Keep the plan as it is",
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Compost moves to Nov 9",
+"Harvest moves to Nov 13"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Compost is 1 day late. Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Launch Sprout without order lookup"
+],
+"messages": []
+}
+],
+"tried": 17,
+"steps": 30
+}
+},
+{
+"id": "B",
+"moves": [
+[
+"backup",
+"SPR-1"
+]
+],
+"name": "Use a nightly order file for Sprout",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Order info up to a day old"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Use a nightly order file for Sprout"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Use a nightly order file for Sprout\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: order info up to a day old.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we use a nightly order file for Sprout. What do you need from me to make that work?"
+}
+],
+"breaks": {
+"day": 11,
+"what": "Your plan stopped working. Compost is 1 day late. Harvest is 1 day late.",
+"news": [
+{
+"at": "2026-10-20T11:40:00",
+"item": "CMP-3",
+"days": 5,
+"who": "Marcus",
+"tool": "Slack",
+"where": "#compost",
+"quote": "We found two more places with old customer data. The delete job is more like 5 days now."
+}
+],
+"title": "Two of three launches are late for the same reason.",
+"why": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost's delete job needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Use a nightly order file for Sprout. Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Compost is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Use a nightly order file for Sprout. Sam takes Compost's delete job from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Sam takes Compost's delete job from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Use a nightly order file for Sprout. Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Use a nightly order file for Sprout. Priya takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Use a nightly order file for Sprout. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Use a nightly order file for Sprout. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+],
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus",
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+]
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "none",
+"moves": [
+[
+"backup",
+"SPR-1"
+]
+],
+"name": "Keep the plan as it is",
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Order info up to a day old",
+"Compost moves to Nov 9",
+"Harvest moves to Nov 13"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Compost is 1 day late. Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Use a nightly order file for Sprout"
+],
+"messages": []
+}
+],
+"tried": 18,
+"steps": 31
+}
+},
+{
+"id": "C",
+"moves": [
+[
+"first",
+"CMP-3",
+"SPR-5"
+]
+],
+"name": "Marcus does Compost's delete job before Sprout's full testing",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Marcus does Compost's delete job before Sprout's full testing"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Marcus does Compost's delete job before Sprout's full testing\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4.\n\nAny concerns?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, could you do Compost's delete job before Sprout's full testing? It helps us land more of our dates. What would make that hard?"
+}
+],
+"breaks": {
+"day": 11,
+"what": "Your plan stopped working. Sprout is 4 days late. Harvest is 1 day late.",
+"news": [
+{
+"at": "2026-10-20T11:40:00",
+"item": "CMP-3",
+"days": 5,
+"who": "Marcus",
+"tool": "Slack",
+"where": "#compost",
+"quote": "We found two more places with old customer data. The delete job is more like 5 days now."
+}
+],
+"title": "Two of three launches are late for the same reason.",
+"why": "Marcus is already on Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Sprout's full testing. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 4,
+"compost": 0,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-11-05",
+"compost": "2026-11-06",
+"harvest": "2026-11-13"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-29"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-29",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Marcus is already on Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Marcus is already on Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Sprout's full testing. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Marcus does Harvest's gift checkout before Sprout's full testing",
+"saw": "Sprout is 7 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Sprout's full testing from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Sprout's full testing from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Compost's delete job from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Compost's delete job from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 4 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 4 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 4 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 4 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost is 2 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+],
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus",
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+]
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "none",
+"moves": [
+[
+"first",
+"CMP-3",
+"SPR-5"
+]
+],
+"name": "Keep the plan as it is",
+"late": {
+"sprout": 4,
+"compost": 0,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-11-05",
+"compost": "2026-11-06",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Sprout moves to Nov 5",
+"Harvest moves to Nov 13"
+],
+"ok": false,
+"no": [],
+"result": "Sprout is 4 days late. Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-29"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-29",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Marcus does Compost's delete job before Sprout's full testing"
+],
+"messages": []
+}
+],
+"tried": 17,
+"steps": 32
+}
+},
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 3,
+"compost": 3,
+"harvest": 3
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-11",
+"harvest": "2026-11-17"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Compost moves to Nov 11",
+"Harvest moves to Nov 17"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Sprout is 3 days late. Compost is 3 days late. Harvest is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-05",
+"end": "2026-11-10"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-05",
+"end": "2026-11-09"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-10",
+"end": "2026-11-13"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 12,
+"steps": 27
+},
+{
+"title": "All three launches are late for the same reason.",
+"why": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 3,
+"compost": 3,
+"harvest": 3
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-11",
+"harvest": "2026-11-17"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-05",
+"end": "2026-11-10"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-05",
+"end": "2026-11-09"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-10",
+"end": "2026-11-13"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Sprout is 3 days late. Compost is 3 days late. Harvest is 3 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Harvest is 2 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 3 days late. Harvest is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 3 days late. Harvest is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+],
+"breaks": {
+"day": 11,
+"what": "Your plan stopped working. Compost is 1 day late. Harvest is 1 day late.",
+"news": [
+{
+"at": "2026-10-20T11:40:00",
+"item": "CMP-3",
+"days": 5,
+"who": "Marcus",
+"tool": "Slack",
+"where": "#compost",
+"quote": "We found two more places with old customer data. The delete job is more like 5 days now."
+}
+],
+"title": "Two of three launches are late for the same reason.",
+"why": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost's delete job needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Launch Sprout without order lookup. Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Compost is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Launch Sprout without order lookup. Priya takes Compost's delete job from Marcus",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Launch Sprout without order lookup. Sam takes Compost's delete job from Marcus",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Sam takes Compost's delete job from Marcus",
+"saw": "No. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Launch Sprout without order lookup. Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Launch Sprout without order lookup. Priya takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Launch Sprout without order lookup. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Launch Sprout without order lookup. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup. Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost is 2 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"cut",
+"SPR-1"
+],
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Launch Sprout without order lookup. Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Launch Sprout without order lookup",
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Launch Sprout without order lookup\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "none",
+"moves": [
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Keep the plan as it is",
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Compost moves to Nov 9",
+"Harvest moves to Nov 13"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Compost is 1 day late. Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Launch Sprout without order lookup"
+],
+"messages": []
+}
+],
+"tried": 17,
+"steps": 30
+}
+},
+{
+"id": "B",
+"moves": [
+[
+"backup",
+"SPR-1"
+]
+],
+"name": "Use a nightly order file for Sprout",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Order info up to a day old"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Use a nightly order file for Sprout"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Use a nightly order file for Sprout\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: order info up to a day old.\n\nAny concerns?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we use a nightly order file for Sprout. What do you need from me to make that work?"
+}
+],
+"breaks": {
+"day": 11,
+"what": "Your plan stopped working. Compost is 1 day late. Harvest is 1 day late.",
+"news": [
+{
+"at": "2026-10-20T11:40:00",
+"item": "CMP-3",
+"days": 5,
+"who": "Marcus",
+"tool": "Slack",
+"where": "#compost",
+"quote": "We found two more places with old customer data. The delete job is more like 5 days now."
+}
+],
+"title": "Two of three launches are late for the same reason.",
+"why": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost's delete job needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost's delete job needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Use a nightly order file for Sprout. Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Compost is 4 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Use a nightly order file for Sprout. Priya takes Compost's delete job from Marcus",
+"saw": "Compost is 2 days late. Harvest is 3 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Use a nightly order file for Sprout. Sam takes Compost's delete job from Marcus",
+"saw": "Compost is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Use a nightly order file for Sprout. Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Use a nightly order file for Sprout. Priya takes Harvest's gift shop testing from Sam",
+"saw": "Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Use a nightly order file for Sprout. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Use a nightly order file for Sprout. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Compost is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout. Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+],
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus",
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+]
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "none",
+"moves": [
+[
+"backup",
+"SPR-1"
+]
+],
+"name": "Keep the plan as it is",
+"late": {
+"sprout": 0,
+"compost": 1,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-09",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Order info up to a day old",
+"Compost moves to Nov 9",
+"Harvest moves to Nov 13"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Compost is 1 day late. Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-27",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-03",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Use a nightly order file for Sprout"
+],
+"messages": []
+}
+],
+"tried": 19,
+"steps": 31
+}
+},
+{
+"id": "C",
+"moves": [
+[
+"first",
+"CMP-3",
+"SPR-5"
+]
+],
+"name": "Marcus does Compost's delete job before Sprout's full testing",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Marcus does Compost's delete job before Sprout's full testing"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Marcus does Compost's delete job before Sprout's full testing\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4.\n\nAny concerns?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, could you do Compost's delete job before Sprout's full testing? It helps us land more of our dates. What would make that hard?"
+}
+],
+"breaks": {
+"day": 11,
+"what": "Your plan stopped working. Sprout is 4 days late. Harvest is 1 day late.",
+"news": [
+{
+"at": "2026-10-20T11:40:00",
+"item": "CMP-3",
+"days": 5,
+"who": "Marcus",
+"tool": "Slack",
+"where": "#compost",
+"quote": "We found two more places with old customer data. The delete job is more like 5 days now."
+}
+],
+"title": "Two of three launches are late for the same reason.",
+"why": "Marcus is already on Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Sprout's full testing. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 4,
+"compost": 0,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-11-05",
+"compost": "2026-11-06",
+"harvest": "2026-11-13"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-29"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-29",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Marcus is already on Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Marcus is already on Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Sprout's full testing. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Marcus does Harvest's gift checkout before Sprout's full testing",
+"saw": "Sprout is 7 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Sprout's full testing from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Sprout's full testing from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Compost's delete job from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Compost's delete job from Marcus",
+"saw": "That can't work.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 4 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 4 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 4 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Priya takes Harvest's gift checkout from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 4 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing. Sam takes Harvest's gift checkout from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost is 2 days late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+],
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus",
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+]
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+]
+},
+{
+"id": "none",
+"moves": [
+[
+"first",
+"CMP-3",
+"SPR-5"
+]
+],
+"name": "Keep the plan as it is",
+"late": {
+"sprout": 4,
+"compost": 0,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-11-05",
+"compost": "2026-11-06",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Sprout moves to Nov 5",
+"Harvest moves to Nov 13"
+],
+"ok": false,
+"no": [],
+"result": "Sprout is 4 days late. Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-29"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-29",
+"end": "2026-11-03"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Marcus does Compost's delete job before Sprout's full testing"
+],
+"messages": []
+}
+],
+"tried": 17,
+"steps": 32
+}
+},
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 3,
+"compost": 3,
+"harvest": 3
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-11",
+"harvest": "2026-11-17"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Compost moves to Nov 11",
+"Harvest moves to Nov 17"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Sprout is 3 days late. Compost is 3 days late. Harvest is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-05",
+"end": "2026-11-10"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-05",
+"end": "2026-11-09"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-10",
+"end": "2026-11-13"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 12,
+"steps": 27
+},
+{
+"title": "All three launches are late for the same reason.",
+"why": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 3,
+"compost": 5,
+"harvest": 5
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-13",
+"harvest": "2026-11-19"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-09"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-09",
+"end": "2026-11-12"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-09",
+"end": "2026-11-11"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-12",
+"end": "2026-11-17"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Compost is 2 days late. Harvest is 2 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+],
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus",
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+],
+"breaks": null
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+],
+"breaks": null
+},
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 3,
+"compost": 5,
+"harvest": 5
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-13",
+"harvest": "2026-11-19"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Compost moves to Nov 13",
+"Harvest moves to Nov 19"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Sprout is 3 days late. Compost is 5 days late. Harvest is 5 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-09"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-09",
+"end": "2026-11-12"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-09",
+"end": "2026-11-11"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-12",
+"end": "2026-11-17"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 13,
+"steps": 29
+},
+{
+"title": "All three launches are late for the same reason.",
+"why": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 3,
+"compost": 5,
+"harvest": 5
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-13",
+"harvest": "2026-11-19"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-09"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-09",
+"end": "2026-11-12"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-09",
+"end": "2026-11-11"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-12",
+"end": "2026-11-17"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Sprout is 1 day late. Compost is 3 days late. Harvest is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+],
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus",
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+],
+"breaks": null
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+],
+"breaks": null
+},
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 3,
+"compost": 5,
+"harvest": 5
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-13",
+"harvest": "2026-11-19"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Compost moves to Nov 13",
+"Harvest moves to Nov 19"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Sprout is 3 days late. Compost is 5 days late. Harvest is 5 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-09"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-09",
+"end": "2026-11-12"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-09",
+"end": "2026-11-11"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-12",
+"end": "2026-11-17"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 13,
+"steps": 29
+},
+{
+"title": "All three launches are late for the same reason.",
+"why": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 3,
+"compost": 5,
+"harvest": 5
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-13",
+"harvest": "2026-11-19"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-09"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-09",
+"end": "2026-11-12"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-09",
+"end": "2026-11-11"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-12",
+"end": "2026-11-17"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 4 days late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Sprout is 2 days late. Compost is 4 days late. Harvest is 4 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Use a nightly order file for Sprout",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+],
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus",
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+],
+"breaks": null
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-22",
+"end": "2026-10-30"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-30",
+"end": "2026-11-05"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: Sprout moves to Nov 4; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+],
+"breaks": null
+},
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 3,
+"compost": 5,
+"harvest": 5
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-13",
+"harvest": "2026-11-19"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Compost moves to Nov 13",
+"Harvest moves to Nov 19"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Sprout is 3 days late. Compost is 5 days late. Harvest is 5 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-09"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-09",
+"end": "2026-11-12"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-09",
+"end": "2026-11-11"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-12",
+"end": "2026-11-17"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 13,
+"steps": 29
+},
+{
+"title": "All three launches are late for the same reason.",
+"why": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"now": {
+"late": {
+"sprout": 3,
+"compost": 5,
+"harvest": 5
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-13",
+"harvest": "2026-11-19"
+},
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-09"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-09",
+"end": "2026-11-12"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-09",
+"end": "2026-11-11"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-12",
+"end": "2026-11-17"
+}
+]
+},
+"trail": [
+{
+"tool": "look",
+"why": "See how late everything is",
+"plan": "",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 5 days late.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Compost up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That holds up Compost's sign-off.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing. That keeps Marcus from Compost's delete job. Compost's delete job also needs 2 more days than planned. That keeps Marcus from Harvest's gift checkout. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Compost's delete job before Sprout's full testing?",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Sprout is 5 days late. Harvest is 2 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Compost's delete job before Sprout's full testing",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus does Harvest's gift checkout before Compost's delete job?",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Marcus does Harvest's gift checkout before Compost's delete job",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Launch Sprout without order lookup",
+"saw": "Compost is 1 day late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Launch Sprout without order lookup",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if we use a nightly order file for Sprout?",
+"plan": "Use a nightly order file for Sprout",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 5 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Compost's delete job from Marcus?",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Compost's delete job from Marcus?",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "Sprout is 3 days late. Compost is 3 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Compost's delete job from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move. Sam is new, and deleted data can't come back. That needs someone senior. I won't suggest that again.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Sprout's full testing from Marcus?",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 2 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Sprout's full testing from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Sprout's full testing from Marcus?",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "Sprout is 4 days late. Compost is 1 day late. Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Sprout's full testing from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Marcus takes Harvest's gift shop testing from Sam?",
+"plan": "Marcus takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift shop testing from Sam?",
+"plan": "Priya takes Harvest's gift shop testing from Sam",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 6 days late.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Priya takes Harvest's gift checkout from Marcus?",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late. Harvest is 2 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "try_plan",
+"why": "What if Sam takes Harvest's gift checkout from Marcus?",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "Sprout is 3 days late. Compost is 5 days late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Sam takes Harvest's gift checkout from Marcus",
+"saw": "No. Compost can't be late. It's a legal deadline, so it can't move.",
+"good": false
+},
+{
+"tool": "why",
+"why": "Find out what's holding Sprout up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Sprout's order lookup can't start until Oct 26. That holds up Sprout's full testing.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Priya takes Compost's delete job from Marcus",
+"saw": "Compost's delete job needs 2 more days than planned. That keeps Priya from Harvest's gift finder. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Sprout without order lookup?",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "Harvest is 1 day late.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "Passes every rule.",
+"good": true
+},
+{
+"tool": "why",
+"why": "Find out what's holding Harvest up",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"saw": "Compost's delete job needs 2 more days than planned. That keeps Priya from Harvest's gift finder. That holds up Harvest's gift shop testing.",
+"good": true
+},
+{
+"tool": "try_plan",
+"why": "What if we launch Harvest without the gift finder?",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup. Launch Harvest without the gift finder",
+"saw": "All three land on time.",
+"good": true
+},
+{
+"tool": "check",
+"why": "Get a second opinion",
+"plan": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup. Launch Harvest without the gift finder",
+"saw": "Passes every rule.",
+"good": true
+}
+],
+"plans": [
+{
+"id": "A",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+],
+[
+"cut",
+"SPR-1"
+],
+[
+"cut",
+"HRV-2"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup. Launch Harvest without the gift finder",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 0
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-12"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Shoppers browse for gifts themselves",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "All three land on time.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-23",
+"end": "2026-11-02"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-05",
+"end": "2026-11-10"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus",
+"Launch Sprout without order lookup",
+"Launch Harvest without the gift finder"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n- Launch Sprout without order lookup\n- Launch Harvest without the gift finder\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 12, on time.\n\nWhat we give up: customers check orders on the website for now; shoppers browse for gifts themselves; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, here's the new plan: we launch Harvest without the gift finder. What do you need from me to make that work?"
+}
+],
+"breaks": null
+},
+{
+"id": "B",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+],
+[
+"cut",
+"SPR-1"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus. Launch Sprout without order lookup",
+"late": {
+"sprout": 0,
+"compost": 0,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-10-30",
+"compost": "2026-11-06",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Customers check orders on the website for now",
+"Harvest moves to Nov 13",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-22",
+"end": "2026-10-27"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-23",
+"end": "2026-11-02"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-11-02",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-10-30",
+"end": "2026-11-04"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus",
+"Launch Sprout without order lookup"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n- Launch Sprout without order lookup\n\nWhere that leaves us: Sprout: Oct 30, on time. Compost: Nov 6, on time. Harvest: Nov 13, 1 day late.\n\nWhat we give up: customers check orders on the website for now; Harvest moves to Nov 13; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+},
+{
+"to": "Sam",
+"text": "Hi Sam, here's the new plan: we launch Sprout without order lookup. What do you need from me to make that work?"
+}
+],
+"breaks": null
+},
+{
+"id": "C",
+"moves": [
+[
+"hand",
+"CMP-3",
+"Priya"
+]
+],
+"name": "Priya takes Compost's delete job from Marcus",
+"late": {
+"sprout": 3,
+"compost": 0,
+"harvest": 1
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-06",
+"harvest": "2026-11-13"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Harvest moves to Nov 13",
+"Priya gets extra work"
+],
+"ok": true,
+"no": [],
+"result": "Sprout is 3 days late. Harvest is 1 day late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Priya",
+"start": "2026-10-23",
+"end": "2026-11-02"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-11-02",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-05"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-02",
+"end": "2026-11-04"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-06",
+"end": "2026-11-11"
+}
+],
+"steps": [
+"Priya takes Compost's delete job from Marcus"
+],
+"messages": [
+{
+"to": "Dana",
+"text": "Hi Dana, here's the plan for all our programs.\n\n- Priya takes Compost's delete job from Marcus\n\nWhere that leaves us: Sprout: Nov 4, 3 days late. Compost: Nov 6, on time. Harvest: Nov 13, 1 day late.\n\nWhat we give up: Sprout moves to Nov 4; Harvest moves to Nov 13; Priya gets extra work.\n\nAny concerns?"
+},
+{
+"to": "Priya",
+"text": "Hi Priya, could you take Compost's delete job from Marcus? Marcus has too much that week. What would it push out for you?"
+},
+{
+"to": "Marcus",
+"text": "Hi Marcus, you've got a lot that week, so I asked Priya to take Compost's delete job. Could you walk Priya through it?"
+}
+],
+"breaks": null
+},
+{
+"id": "none",
+"moves": [],
+"name": "Do nothing",
+"late": {
+"sprout": 3,
+"compost": 5,
+"harvest": 5
+},
+"ends": {
+"sprout": "2026-11-04",
+"compost": "2026-11-13",
+"harvest": "2026-11-19"
+},
+"gives": [
+"Sprout moves to Nov 4",
+"Compost moves to Nov 13",
+"Harvest moves to Nov 19"
+],
+"ok": false,
+"no": [
+"Compost can't be late. It's a legal deadline, so it can't move."
+],
+"result": "Sprout is 3 days late. Compost is 5 days late. Harvest is 5 days late.",
+"bars": [
+{
+"id": "OPS-1",
+"name": "Privacy review",
+"program": "sprout",
+"who": "Noor",
+"start": "2026-10-14",
+"end": "2026-10-19"
+},
+{
+"id": "SPR-1",
+"name": "Order lookup",
+"program": "sprout",
+"who": "Sam",
+"start": "2026-10-26",
+"end": "2026-10-28"
+},
+{
+"id": "SPR-3",
+"name": "Handoff to a person",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-15",
+"end": "2026-10-20"
+},
+{
+"id": "SPR-2",
+"name": "Answer quality",
+"program": "sprout",
+"who": "Priya",
+"start": "2026-10-16",
+"end": "2026-10-21"
+},
+{
+"id": "CMP-1",
+"name": "Old data search",
+"program": "compost",
+"who": "Sam",
+"start": "2026-10-19",
+"end": "2026-10-22"
+},
+{
+"id": "CMP-2",
+"name": "Data rules",
+"program": "compost",
+"who": "Noor",
+"start": "2026-10-20",
+"end": "2026-10-22"
+},
+{
+"id": "HRV-3",
+"name": "Gift page design",
+"program": "harvest",
+"who": "Lucia",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "OPS-2",
+"name": "Support training",
+"program": "sprout",
+"who": "Ben",
+"start": "2026-10-21",
+"end": "2026-10-26"
+},
+{
+"id": "SPR-5",
+"name": "Full testing",
+"program": "sprout",
+"who": "Marcus",
+"start": "2026-10-28",
+"end": "2026-11-02"
+},
+{
+"id": "CMP-3",
+"name": "Delete job",
+"program": "compost",
+"who": "Marcus",
+"start": "2026-11-02",
+"end": "2026-11-09"
+},
+{
+"id": "OPS-3",
+"name": "Launch email",
+"program": "sprout",
+"who": "Ravi",
+"start": "2026-10-27",
+"end": "2026-10-28"
+},
+{
+"id": "HRV-2",
+"name": "Gift finder",
+"program": "harvest",
+"who": "Priya",
+"start": "2026-10-28",
+"end": "2026-11-03"
+},
+{
+"id": "HRV-1",
+"name": "Gift checkout",
+"program": "harvest",
+"who": "Marcus",
+"start": "2026-11-09",
+"end": "2026-11-12"
+},
+{
+"id": "CMP-4",
+"name": "Sign-off",
+"program": "compost",
+"who": "Noor",
+"start": "2026-11-09",
+"end": "2026-11-11"
+},
+{
+"id": "HRV-4",
+"name": "Holiday ads",
+"program": "harvest",
+"who": "Ravi",
+"start": "2026-11-03",
+"end": "2026-11-06"
+},
+{
+"id": "HRV-5",
+"name": "Gift shop testing",
+"program": "harvest",
+"who": "Sam",
+"start": "2026-11-12",
+"end": "2026-11-17"
+}
+],
+"steps": [],
+"messages": [],
+"breaks": null
+}
+],
+"tried": 14,
+"steps": 32
+}
+]
+},
 "days": [
 {
 "day": "2026-10-05",

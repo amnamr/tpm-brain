@@ -73,3 +73,9 @@ class Memory:
             raise KeyError(f"No option called {option}")
         self.do("pick_option", o["name"], now, approved_by=who)
         self.d["decisions"][f"pick:{brief['item']}:{now.isoformat()}"] = {"on": now.date().isoformat(), "what": f"{o['name']}. Why: {why}", "where": f"{who}'s call"}
+
+    def pick_plan(self, plan: dict, why: str, who: str, now: datetime) -> None:
+        """A plan across programs. The orchestrator keeps checking it from here on."""
+        self.do("pick_option", plan["name"], now, approved_by=who)
+        self.d["plan"] = {"moves": plan["moves"], "late": plan["late"], "name": plan["name"], "at": now.isoformat(), "told": None}
+        self.d["decisions"][f"plan:{now.isoformat()}"] = {"on": now.date().isoformat(), "what": f"{plan['name']}. Why: {why}", "where": f"{who}'s call"}

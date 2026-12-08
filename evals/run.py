@@ -6,7 +6,8 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-from brain import days, load, reader, think, voice, write
+from brain import days, export, load, reader, think, voice, write
+from evals import portfolio
 
 END = datetime(2026, 10, 23, 16, 30)
 
@@ -30,6 +31,8 @@ def run() -> dict:
     for s in story:
         for o in (s["brief"] or {"options": []})["options"]:
             drafts += [write.director({**s, "picked": o["id"]}), write.team({**s, "picked": o["id"]})]
+    for d in export._portfolio(story)["days"]:
+        drafts += [m["text"] for p in d["plans"] for m in p["messages"]]
     issues = [(d, v) for d in drafts for v in voice.check(d)]
     lag = [days.between(datetime.fromisoformat(want[k]["from"]).date(), datetime.fromisoformat(first[k]).date()) for k in caught]
     return {"caught": caught, "want": want, "missed": [want[k]["what"] for k in want if k not in first], "false": [k for k in first if k not in want], "first": first, "same_day": sum(x <= 0 for x in lag), "hold": hold, "lines": len(lines), "drafts": len(drafts),
@@ -41,6 +44,8 @@ def main() -> int:
     flagged = len(r["caught"]) + len(r["false"])
     rows = [("Hidden problems caught", len(r["caught"]), len(r["want"]), .8), ("Flags that were real", len(r["caught"]), flagged, .9), ("Caught the same day", r["same_day"], len(r["caught"]), .9),
             ("New messages read correctly", r["hold"], r["lines"], .75), ("Drafts that sound like me", r["clean"], r["drafts"], 1), ("Flags with a source", r["proof"], r["findings"], 1)]
+    o = portfolio.run()
+    rows += [("Orchestrator found a fix", o["helped"], o["fixable"], .8), ("It was the best fix", o["best"], o["fixable"], .7), ("Its plans follow the rules", o["brought"] - o["broke"], o["brought"], 1)]
     bad = False
     for name, ok, n, bar in rows:
         low = n == 0 or ok / n < bar

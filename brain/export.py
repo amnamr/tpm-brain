@@ -4,9 +4,46 @@ from __future__ import annotations
 import json
 from datetime import datetime
 
-from . import ask, days, load, schedule, think, write
+from . import ask, days, load, orchestrator, portfolio, schedule, think, write
 
 END = datetime(2026, 10, 23, 16, 30)
+
+
+def _bars(w: dict, r: dict) -> list[dict]:
+    return [{"id": i, "name": w["tasks"][i]["name"], "program": w["tasks"][i]["program"], "who": x["owner"], "start": x["start"].isoformat(), "end": x["end"].isoformat()} for i, x in r["tasks"].items() if x["owner"] and not w["tasks"][i]["done"]]
+
+
+def _result(w: dict, r: dict) -> dict:
+    return {"late": r["late"], "ends": {p: e.isoformat() for p, e in r["ends"].items()}, "bars": _bars(w, r)}
+
+
+def _agent(w: dict, start: portfolio.Moves = ()) -> dict:
+    run = orchestrator.Run(w, start).go()
+    plans = []
+    for p in run.bring():
+        m = tuple(tuple(x) for x in p["moves"])
+        plans.append({**p, **_result(w, run.tried[m]), "steps": [orchestrator.say_move(w, x) for x in m], "messages": orchestrator.messages(w, p) if p["id"] != "none" else []})
+    return {**orchestrator.story(w, run.base), "now": _result(w, run.base), "trail": run.trail, "plans": plans, "tried": len(run.tried) - len(run.roots), "steps": len(run.trail)}
+
+
+def _portfolio(story: list[dict]) -> dict:
+    """What the orchestrator did each day, and how every plan you could pick holds up after that."""
+    worlds = [portfolio.world(s["now"], snaps={"sprout": s}) for s in story]
+    out = []
+    for n, w in enumerate(worlds):
+        d = _agent(w)
+        for p in d["plans"]:
+            p["breaks"] = None
+            if p["id"] == "none":
+                continue
+            kept = {"moves": p["moves"], "late": p["late"], "at": w["now"].isoformat()}
+            for k in range(n + 1, len(worlds)):
+                b = orchestrator.watch(worlds[k], kept)
+                if b:
+                    p["breaks"] = {"day": k, "what": b["what"], "news": b["news"], **_agent(portfolio.remember(worlds[k], kept), b["moves"])}
+                    break
+        out.append(d)
+    return {"programs": [{**p, "launch": p["launch"].isoformat()} for p in worlds[0]["programs"].values()], "days": out}
 
 
 def data() -> dict:
@@ -32,7 +69,7 @@ def data() -> dict:
             "ask": [{"q": q, "match": m, **dict(zip(("answer", "sources"), fn(s)))} for q, m, fn in ask.questions(s)],
             "score": s["score"], "read": len(s["program"]["messages"]) + len(s["program"]["tickets"])})
     p = story[0]["program"]
-    return {"name": p["name"], "about": p["about"], "kickoff": p["kickoff"].isoformat(), "launch": p["launch"].isoformat(), "jobs": schedule.jobs(), "suggest": list(ask.SUGGEST), "skip": sorted(ask.SKIP), "total": len(think.key(load.SAMPLE)), "days": out}
+    return {"name": p["name"], "about": p["about"], "kickoff": p["kickoff"].isoformat(), "launch": p["launch"].isoformat(), "jobs": schedule.jobs(), "suggest": list(ask.SUGGEST), "skip": sorted(ask.SKIP), "total": len(think.key(load.SAMPLE)), "portfolio": _portfolio(story), "days": out}
 
 
 def text() -> str:

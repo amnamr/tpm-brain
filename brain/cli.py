@@ -6,7 +6,7 @@ import sys
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import ask, claude_reader, days, imports, load, reader, schedule, think, voice, write
+from . import ask, claude_planner, claude_reader, days, imports, load, orchestrator, portfolio, reader, schedule, think, voice, write
 from .memory import Memory
 
 
@@ -42,12 +42,33 @@ def tick(now: datetime, mem: Memory, folder: Path, read) -> list[str]:
     return out
 
 
+def agent(now: datetime, folder: Path, mem: Memory, claude: bool) -> tuple[dict, orchestrator.Run]:
+    """Run the orchestrator. If I already picked a plan, it starts from there."""
+    w, start = portfolio.world(now, folder), ()
+    if mem.d.get("plan"):
+        w, start = portfolio.remember(w, mem.d["plan"]), tuple(tuple(m) for m in mem.d["plan"]["moves"])
+    return w, orchestrator.Run(w, start).go(claude_planner.Claude() if claude else None)
+
+
+def guard(now: datetime, folder: Path, mem: Memory) -> list[str]:
+    """Is the plan I picked still working? Says so once, not every 15 minutes."""
+    plan = mem.d.get("plan")
+    broke = plan and orchestrator.watch(portfolio.world(now, folder), plan)
+    if not broke or broke["what"] == plan["told"]:
+        return []
+    plan["told"] = broke["what"]
+    mem.draft("Heads up", "You", broke["what"], now)
+    mem.save()
+    return [f"Heads up: {broke['what']}"]
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="brain", description="My TPM brain. It spots, weighs, and drafts. I make the call.")
     ap.add_argument("--now", type=datetime.fromisoformat, help="pretend it's this time, like 2026-10-15T16:30")
     ap.add_argument("--folder", type=Path, default=load.SAMPLE, help="where the exports are")
     ap.add_argument("--memory", type=Path, default=load.ROOT / "out" / "memory.json")
-    ap.add_argument("--claude", action="store_true", help="read messages with Claude (sends them to the API)")
+    ap.add_argument("--portfolio", type=Path, default=portfolio.SAMPLE, help="where portfolio.json is")
+    ap.add_argument("--claude", action="store_true", help="read and plan with Claude (sends your program to the API)")
     sub = ap.add_subparsers(dest="cmd", required=True)
     im = sub.add_parser("import", help="turn real exports into a program folder")
     im.add_argument("dest", type=Path)
@@ -56,6 +77,10 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("ask", help="ask a question").add_argument("question")
     sub.add_parser("meetings", help="get ready for what's coming up")
     sub.add_parser("sources", help="where everything came from")
+    sub.add_parser("orchestrate", help="find a way to land every program")
+    c = sub.add_parser("choose", help="pick one of the orchestrator's plans")
+    c.add_argument("plan", type=str.upper)
+    c.add_argument("why")
     sub.add_parser("today", help="what matters right now")
     sub.add_parser("tick", help="run whatever the schedule says is due")
     sub.add_parser("drafts", help="drafts waiting for you")
@@ -89,7 +114,27 @@ def main(argv: list[str] | None = None) -> int:
             if s["brief"]:
                 show_brief(s["brief"])
         elif a.cmd == "tick":
-            print("\n".join(tick(now, mem, a.folder, read)) or "Nothing due.")
+            # the sample portfolio only goes with the sample program
+            mine = not sample and a.portfolio.resolve() == portfolio.SAMPLE.resolve()
+            print("\n".join(tick(now, mem, a.folder, read) + ([] if mine else guard(now, a.portfolio, mem))) or "Nothing due.")
+        elif a.cmd == "orchestrate":
+            w, run = agent(now, a.portfolio, mem, a.claude)
+            t = orchestrator.story(w, run.base)
+            print(f"{t['title']} {t['why']}\n")
+            for x in run.trail:
+                print(f"  {'+' if x['good'] else '-'} {x['why']}\n      {x['saw']}")
+            for x in run.bring():
+                print(f"\n[{x['id']}] {x['name']}\n    {x['result']} You give up: {'; '.join(x['gives'])}")
+        elif a.cmd == "choose":
+            w, run = agent(now, a.portfolio, mem, a.claude)
+            x = next((q for q in run.bring() if q["id"] == a.plan), None)
+            if not x:
+                sys.exit(f"There's no plan {a.plan}.")
+            mem.pick_plan(x, a.why, "me", now)
+            for m in orchestrator.messages(w, x):
+                mem.draft("New plan", m["to"], m["text"], now)
+            mem.save()
+            print(f"Got it: {x['name']}. I wrote the messages and I'll tell you if it stops working.")
         elif a.cmd == "drafts":
             for x in mem.d["drafts"]:
                 if x["status"] == "waiting":

@@ -30,6 +30,18 @@ No direct messages, 1:1 notes, or personal calendar. People need places to think
 ### The people page isn't a scoreboard
 It shows who's stuck and who's carrying a lot, so I know who to help. There's no ranking and no score.
 
+### One agent, not a team of them
+I could have given each program its own agent and let them argue. It sounds cool, but it's harder to follow and harder to trust. One agent that shows every step is easier to check.
+
+### The second opinion is code
+The orchestrator doesn't grade its own plans. Separate rules do: a legal date can't move, someone new doesn't do work that can't be undone, and nobody gets two extra things. Those hold even when Claude is driving.
+
+### It starts from what I picked
+When a plan breaks, it tries to save my plan before it suggests a new one. People have already started on it.
+
+### It doesn't know people
+It assumes one thing at a time and one extra day to hand work over. It can't see that someone's burnt out or on vacation. So every plan ends with a question to the person, not an assignment.
+
 ## How much to trust the score
 
 16 of 18 sounds good. Here's why to be careful:

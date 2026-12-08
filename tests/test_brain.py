@@ -4,7 +4,7 @@ from types import SimpleNamespace as NS
 
 import pytest
 
-from brain import ask, claude_reader, cli, days, export, forecast, imports, load, meetings, reader, schedule, spot, think, voice, weigh, write
+from brain import ask, claude_planner, claude_reader, cli, days, export, forecast, imports, load, meetings, orchestrator, portfolio, reader, schedule, spot, think, voice, weigh, write
 from brain.memory import Memory, allowed
 from brain.sources import last_sync
 from evals import run as evals
@@ -380,3 +380,110 @@ def test_import_then_think(tmp_path):
     s = think.snapshot(at(9), dest)
     assert [f["kind"] for f in s["findings"]] == ["no_owner"] and s["brief"] is None
     assert cli.main(["--folder", str(dest), "--now", "2026-10-09T10:00", "today"]) == 0
+
+
+# ---------- several programs at once ----------
+
+def run(d, **k):
+    return orchestrator.Run(portfolio.world(at(d)), **k).go()
+
+
+def plan_a(d=15):
+    return {**run(d).bring()[0], "at": at(d).isoformat()}
+
+
+def test_one_slip_hits_all_three():
+    assert run(13).base["late"] == {"sprout": 0, "compost": 0, "harvest": 0}
+    r = run(15)
+    assert r.base["late"] == {"sprout": 3, "compost": 3, "harvest": 3}
+    assert {portfolio.why_late(r.w, r.base, p)[-1]["item"] for p in r.w["programs"]} == {"SPR-1"}
+
+
+def test_sprout_matches_its_own_page():
+    """The portfolio and the Sprout pages can't disagree on the date."""
+    for d in (9, 15, 23):
+        assert portfolio.simulate(portfolio.world(at(d)))["ends"]["sprout"] == think.snapshot(at(d))["likely"]
+
+
+@pytest.mark.parametrize("seed", range(12))
+def test_nobody_does_two_things_at_once(seed):
+    from evals.portfolio import random_world
+    mine = {}
+    for t in portfolio.simulate(random_world(seed))["tasks"].values():
+        if t["owner"]:
+            mine.setdefault(t["owner"], []).append((t["start"], t["end"]))
+    for spans in mine.values():
+        spans.sort()
+        assert all(a[1] <= b[0] for a, b in zip(spans, spans[1:]))
+
+
+def test_plans_that_make_no_sense():
+    w = portfolio.world(at(15))
+    for bad in [(("first", "CMP-3", "SPR-5"), ("first", "SPR-5", "CMP-3")), (("hand", "CMP-3", "Ravi"),), (("cut", "CMP-3"),), (("fire", "CMP-3", "Sam"),), (("cut", "nope"),), (("first", "CMP-3"),)]:
+        assert portfolio.simulate(w, bad) is None
+
+
+def test_a_new_person_cant_delete_data():
+    r = run(15)
+    assert ("hand", "CMP-3", "Sam") in r.never
+    assert sum(("hand", "CMP-3", "Sam") in m for m in r.tried) == 1
+    assert not any(["hand", "CMP-3", "Sam"] in p["moves"] for p in r.bring())
+
+
+def test_only_brings_plans_that_passed():
+    for d in (15, 20, 23):
+        r = run(d)
+        plans = r.bring()
+        assert plans[-1]["id"] == "none" and len(plans) > 2
+        assert all(p["ok"] and not p["no"] for p in plans[:-1])
+        assert len({str(p["moves"]) for p in plans}) == len(plans)
+
+
+def test_runs_out_of_steps():
+    assert len(run(15, steps=5).trail) == 5
+
+
+def test_keeps_watching_the_plan_i_picked():
+    a = plan_a()
+    assert orchestrator.watch(portfolio.world(at(19)), a) is None
+    b = orchestrator.watch(portfolio.world(at(20)), a)
+    assert b["late"]["compost"] == 1 and b["news"][0]["item"] == "CMP-3"
+    w = portfolio.remember(portfolio.world(at(20)), a)
+    again = orchestrator.Run(w, b["moves"]).go().bring()
+    assert not any(again[0]["late"].values()) and a["moves"][0] in again[0]["moves"]
+
+
+def test_says_a_plan_broke_once(tmp_path):
+    m = Memory(tmp_path / "m.json")
+    m.pick_plan(plan_a(), "because", "me", at(15))
+    assert not cli.guard(at(19), portfolio.SAMPLE, m)
+    assert cli.guard(at(20), portfolio.SAMPLE, m) and not cli.guard(at(21), portfolio.SAMPLE, m)
+
+
+def test_choose_a_plan(tmp_path, capsys):
+    mem = str(tmp_path / "m.json")
+    assert cli.main(["--memory", mem, "orchestrate"]) == 0
+    assert cli.main(["--memory", mem, "choose", "a", "the date matters"]) == 0
+    d = json.loads((tmp_path / "m.json").read_text())
+    assert d["plan"]["moves"] == [["cut", "SPR-1"]] and {"Dana", "Sam"} <= {x["to"] for x in d["drafts"]}
+    with pytest.raises(SystemExit):
+        cli.main(["--memory", mem, "choose", "none", "x"])
+
+
+def test_claude_can_drive_but_not_cheat():
+    calls = [("look", {}), ("check", {"moves": [["cut", "SPR-1"]]}), ("try_plan", {"moves": [["hand", "CMP-3", "Sam"]]}), ("check", {"moves": [["hand", "CMP-3", "Sam"]]}), ("send_email", {}), ("try_plan", {"moves": [["x"], 7]}),
+             ("try_plan", {"moves": [["cut", "SPR-1"]]}), ("check", {"moves": [["cut", "SPR-1"]]}), ("finish", {})]
+    sent = []
+
+    def create(**k):
+        sent.append(len(k["messages"]))
+        n, a = calls[len(sent) - 1]
+        return NS(content=[NS(type="tool_use", id=str(len(sent)), name=n, input={**a, "why": "because"})])
+    r = run_with(claude_planner.Claude(NS(messages=NS(create=create))))
+    saw = [t["saw"] for t in r.trail]
+    assert saw[1] == saw[4] == "I can't do that."
+    assert [p["id"] for p in r.bring()] == ["A", "none"] and r.bring()[0]["moves"] == [["cut", "SPR-1"]]
+
+
+def run_with(planner):
+    return orchestrator.Run(portfolio.world(at(15))).go(planner)

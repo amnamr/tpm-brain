@@ -1,16 +1,43 @@
 # TPM Brain
 
-My TPM habits, turned into an agent. It reads my program's messages, tickets, and calendar, spots what doesn't add up, preps my meetings, and lays out the tradeoffs. **I make the call.**
+My TPM habits, turned into an agent. It reads my program's messages, tickets, and calendar, spots what doesn't add up, and works out how to land every launch with the people I've got. **I make the call.**
 
 **[Try the demo](https://amnamr.github.io/tpm-brain/)**
 
-![The command center, showing a launch that's heading for three days late](docs/images/today.png)
+![The portfolio page: three launches late for the same reason, with everyone's work on one timeline](docs/images/portfolio.png)
 
 ## The problem
 
 Linear says it's on track. Slack says "still waiting on the API keys." An email says they're coming in two weeks. Someone in a meeting said "somebody should chase that," and nobody did.
 
 A summary gives you four summaries. A good TPM says: **we're going to miss the date, the ticket is wrong, and nobody owns the fix.** That's what I wanted to teach an agent to do.
+
+## The orchestrator
+
+One program can look fine on its own and still be late, because the person it needs is stuck on someone else's launch.
+
+In the demo, a vendor slips on one program. That ties up an engineer named Marcus, and now **all three launches are late, including one with a legal deadline.** So I send the orchestrator in.
+
+```mermaid
+flowchart LR
+    A[Look at<br/>every launch] --> B[Ask why<br/>it's late]
+    B --> C[Try a fix<br/>on a copy]
+    C --> D{Second<br/>opinion}
+    D -- no --> B
+    D -- yes --> E[Show me<br/>the options]
+    E --> F{I pick}
+    F --> G[Watch<br/>the plan]
+    G -- it broke --> B
+```
+
+![The orchestrator trying fixes, with the ones it threw out and why](docs/images/orchestrator.png)
+
+- **It picks its own next step.** Nobody scripts the order. It looks at what came back, then decides what to try.
+- **It learns from a no.** It tries giving a data deletion job to someone new. The check says deleted data can't come back, so it needs someone senior. It doesn't suggest that again.
+- **It can't go rogue.** It only works on a copy, it runs out of steps, and code decides which plans I get to see.
+- **It keeps watching.** Pick a plan on October 15, and it breaks on the 20th. It tells me what changed, then tries to save the plan I picked.
+
+By default, rules decide each step, so it's free and gives the same answer every time. With `--claude`, Claude decides instead, under the same limits. I haven't tested that part live yet.
 
 ## How it thinks
 
@@ -33,6 +60,8 @@ flowchart LR
 | Draft a follow-up | | Delete anything |
 
 ## It shows its work
+
+![Today: what needs me, with the proof](docs/images/today.png)
 
 ![The inputs page, showing what it reads, what it skips, and when each source last synced](docs/images/inputs.png)
 
@@ -77,8 +106,13 @@ I hid 18 problems and some decoys in a made-up AI launch, then let it read along
 | Caught the same day | 16 of 16 |
 | Flags that were on the list | 16 of 17 |
 | Drafts that pass my voice check | all of them |
+| Orchestrator plans that follow the rules | 92 of 92 |
+| Orchestrator found a fix | 40 of 45 |
+| It was the best fix | 37 of 45 |
 
 It missed two: an engineer being sarcastic, and two teams who each thought the other was doing the training. Those are the ones a person catches by knowing people. The other flag was a real blocker that cleared up a day later.
+
+For the orchestrator, code made 60 random portfolios in trouble, and 45 could be improved. "Best" means nothing beat it when I tried every possible plan of up to two moves.
 
 Claude and I wrote the story and the rules together, so this shows that it works, not how it'd do on your program. [More on that](docs/DECISIONS.md#how-much-to-trust-the-score).
 
@@ -104,6 +138,8 @@ python3 -m brain decide cut "The date matters more than this feature"
 python3 -m brain --now 2026-10-22T16:30 today     # skip ahead
 python3 -m brain ask "Will we launch on time?"
 python3 -m brain meetings
+python3 -m brain orchestrate                       # find a way to land all three
+python3 -m brain choose A "The date matters more"
 python3 -m evals.run                               # see the scores
 ```
 
@@ -113,7 +149,7 @@ To use your own program, import the exports you already have:
 python3 -m brain import private/my-program --slack slack-export/ --jira jira.csv --linear linear.csv --email mail.mbox --calendar cal.ics --notes notes/
 ```
 
-Fill in `plan.json` and `people.json`, then add `--folder private/my-program` to any command. Git ignores everything in `private/`. Check your company's rules before you export anything from work. To put it on a schedule, run `python3 -m brain --folder private/my-program tick` every 15 minutes with cron.
+Fill in `plan.json` and `people.json`, then add `--folder private/my-program` to any command. Git ignores everything in `private/`. Check your company's rules before you export anything from work. For several programs, copy `portfolio/portfolio.json` and add `--portfolio` with its folder. To put it on a schedule, run `python3 -m brain --folder private/my-program tick` every 15 minutes with cron.
 
 ## What's next
 
@@ -121,7 +157,8 @@ Fill in `plan.json` and `people.json`, then add `--folder private/my-program` to
 - [x] **V2:** shows its sources, preps meetings, tracks promises, answers questions, and imports real exports
 - [ ] **Live Slack, Linear, and Jira**, starting read-only
 - [ ] **Reading with Claude.** It's built (`--claude`), but it hasn't proven it beats the rules yet
-- [ ] **More than one program**, rolled up into one view
+- [x] **V3:** several programs at once, and an agent that finds a way to land them
+- [ ] **Letting Claude drive the orchestrator.** It's built, but it has to beat the rules first
 - [ ] **"Have we seen this before?"** Lessons it can bring back on the next program
 - [ ] **A launch go/no-go page**
 - [ ] **Learning from my edits** to the drafts

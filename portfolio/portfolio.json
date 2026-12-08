@@ -1,0 +1,32 @@
+{
+ "people": {
+  "Marcus": {"can": ["engineering"]},
+  "Priya": {"can": ["engineering", "ai"]},
+  "Sam": {"can": ["engineering"], "new": true},
+  "Lucia": {"can": ["design"]},
+  "Noor": {"can": ["privacy"]},
+  "Ben": {"can": ["support"]},
+  "Ravi": {"can": ["marketing"]}
+ },
+ "programs": [
+  {"id": "sprout", "name": "Sprout", "what": "The AI help assistant", "folder": "program", "fixed": false, "stakes": "Dana told the board October 30", "skills": {"SPR-1": "engineering", "SPR-2": "ai", "SPR-3": "engineering", "SPR-4": "design", "SPR-5": "engineering", "OPS-1": "privacy", "OPS-2": "support", "OPS-3": "marketing"}},
+  {"id": "compost", "name": "Compost", "what": "Deleting old customer data", "launch": "2026-11-06", "fixed": true, "stakes": "It's a legal deadline, so it can't move", "items": [
+   {"id": "CMP-1", "name": "Old data search", "owner": "Sam", "skill": "engineering", "days": 3, "needs": [], "due": "2026-10-22"},
+   {"id": "CMP-2", "name": "Data rules", "owner": "Noor", "skill": "privacy", "days": 2, "needs": [], "due": "2026-10-22"},
+   {"id": "CMP-3", "name": "Delete job", "owner": "Marcus", "skill": "engineering", "days": 3, "needs": ["CMP-1", "CMP-2"], "due": "2026-10-30", "careful": "deleted data can't come back"},
+   {"id": "CMP-4", "name": "Sign-off", "owner": "Noor", "skill": "privacy", "days": 2, "needs": ["CMP-3"], "due": "2026-11-04"},
+   {"id": "CMP-GO", "name": "Deadline", "days": 2, "needs": ["CMP-4"], "due": "2026-11-06"}
+  ]},
+  {"id": "harvest", "name": "Harvest", "what": "The holiday gift shop", "launch": "2026-11-12", "fixed": false, "stakes": "The holiday ads start November 12", "items": [
+   {"id": "HRV-1", "name": "Gift checkout", "owner": "Marcus", "skill": "engineering", "days": 3, "needs": [], "due": "2026-11-04"},
+   {"id": "HRV-2", "name": "Gift finder", "owner": "Priya", "skill": "ai", "days": 4, "needs": [], "due": "2026-11-03", "cut": {"name": "Launch Harvest without the gift finder", "gives": "Shoppers browse for gifts themselves"}},
+   {"id": "HRV-3", "name": "Gift page design", "owner": "Lucia", "skill": "design", "days": 3, "needs": [], "due": "2026-10-26"},
+   {"id": "HRV-4", "name": "Holiday ads", "owner": "Ravi", "skill": "marketing", "days": 3, "needs": [], "due": "2026-11-06"},
+   {"id": "HRV-5", "name": "Gift shop testing", "owner": "Sam", "skill": "engineering", "days": 3, "needs": ["HRV-1", "HRV-2", "HRV-3"], "due": "2026-11-10"},
+   {"id": "HRV-GO", "name": "Launch", "days": 2, "needs": ["HRV-4", "HRV-5"], "due": "2026-11-12"}
+  ]}
+ ],
+ "changes": [
+  {"at": "2026-10-20T11:40:00", "item": "CMP-3", "days": 5, "who": "Marcus", "tool": "Slack", "where": "#compost", "quote": "We found two more places with old customer data. The delete job is more like 5 days now."}
+ ]
+}

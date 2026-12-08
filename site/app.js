@@ -1,6 +1,6 @@
 (() => {
-  const $ = (id) => document.getElementById(id), D = BRAIN.days, VIEWS = { today: "Today", ask: "Ask", meetings: "Meetings", decide: "Decide", updates: "Updates", plan: "Plan", people: "People", inputs: "Inputs", logs: "Logs", score: "How it did", about: "About" };
-  const st = { d: 8, view: "today", sel: null, pick: null, pickDay: null, tab: "director", sent: {}, edits: {}, meet: null, q: "", tool: "", hit: null, ans: null };
+  const $ = (id) => document.getElementById(id), D = BRAIN.days, VIEWS = { portfolio: "Portfolio", today: "Today", ask: "Ask", meetings: "Meetings", decide: "Decide", updates: "Updates", plan: "Plan", people: "People", inputs: "Inputs", logs: "Logs", score: "How it did", about: "About" };
+  const st = { d: 8, view: "portfolio", sel: null, pick: null, pickDay: null, tab: "director", sent: {}, edits: {}, meet: null, q: "", tool: "", hit: null, ans: null };
   const date = (s) => new Date(s + "T12:00:00"), long = (s) => date(s).toLocaleDateString("en-CA", { weekday: "long", month: "long", day: "numeric" }), short = (s) => date(s).toLocaleDateString("en-CA", { month: "short", day: "numeric" });
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
   const day = () => D[st.d], pick = () => (st.pick && day().brief && st.d >= st.pickDay ? st.pick : null);
@@ -8,6 +8,7 @@
   let tt; const toast = (m) => { $("toast").textContent = m; $("toast").hidden = false; clearTimeout(tt); tt = setTimeout(() => ($("toast").hidden = true), 2600); };
 
   function deck() {
+    $("track").hidden = st.view === "portfolio";
     const x = day(), o = pick() && x.brief.options.find((q) => q.id === pick()), late = o ? o.late : x.late;
     const n = x.findings.filter((f) => f.interrupt).length;
     $("headline").textContent = (late > 0 ? `${BRAIN.name} is heading for ${o ? o.launch : short(x.likely)}, ${late} working days late.` : `${BRAIN.name} is on track for ${short(BRAIN.launch)}.`) + (n ? ` ${n} ${n === 1 ? "thing needs" : "things need"} you.` : " Nothing needs you.");
@@ -15,9 +16,10 @@
     $("track").setAttribute("aria-label", `Today is ${short(x.day)}. Planned launch ${short(BRAIN.launch)}.` + (late > 0 ? ` Likely launch ${o ? o.launch : short(x.likely)}.` : ""));
     $("track").innerHTML = `<div class="rail"></div><div class="done" style="width:${today}%"></div>` + (late > 0 ? `<div class="gap" style="left:${plan}%;width:${likely - plan}%"></div><i class="late" style="left:${likely}%"></i><span class="pin low edge" style="left:100%">Likely ${o ? o.launch : short(x.likely)}</span>` : "") +
       `<i style="left:${plan}%"></i><span class="pin edge" style="left:${plan + 2}%">Planned launch ${short(BRAIN.launch)}</span><i class="now" style="left:${today}%"></i><span class="pin low ${today < 6 ? "start" : ""}" style="left:${today}%">${short(x.day)}</span>`;
+    if (st.view === "portfolio") $("headline").textContent = PF.headline(st.d);
     $("day").value = st.d; $("prev").disabled = st.d === 0; $("next").disabled = st.d === D.length - 1;
-const x2 = day(), nums = { today: n, meetings: x2.upcoming.length, decide: x2.brief && !pick() ? 1 : 0, inputs: x2.feeds.some((q) => q.stale) ? "!" : 0 };
-    $("nav").innerHTML = Object.entries(VIEWS).map(([k, v]) => (k === "plan" || k === "logs" ? "<hr>" : "") + `<a href="#${k}" ${k === st.view ? 'aria-current="page"' : ""}>${v}${nums[k] ? `<span>${nums[k]}</span>` : ""}</a>`).join("");
+const x2 = day(), nums = { portfolio: PF.alert(st.d), today: n, meetings: x2.upcoming.length, decide: x2.brief && !pick() ? 1 : 0, inputs: x2.feeds.some((q) => q.stale) ? "!" : 0 };
+    $("nav").innerHTML = Object.entries(VIEWS).map(([k, v]) => (k === "today" || k === "plan" || k === "logs" ? "<hr>" : "") + `<a href="#${k}" ${k === st.view ? 'aria-current="page"' : ""}>${v}${nums[k] ? `<span>${nums[k]}</span>` : ""}</a>`).join("");
   }
 
   const item = (f) => `<button class="pick" data-sel="${esc(f.id)}" aria-pressed="${f.id === st.sel}"><b>${f.new ? '<em class="tag new">New</em>' : ""}${esc(f.name)}</b><span><em class="tag ${f.level}">${f.level}</em>${esc(f.interrupt || f.title)}</span></button>`;
@@ -32,7 +34,9 @@ const x2 = day(), nums = { today: n, meetings: x2.upcoming.length, decide: x2.br
     return { ...base, answer: hits.length ? "Here's the closest thing I've read." : "I don't know. Nothing I've read covers that, and I'd rather not guess.", sources: hits };
   }
   function feedRows() { const q = st.q.toLowerCase(), rows = day().feed.filter((r) => (!st.tool || r.tool === st.tool) && (!q || `${r.text} ${r.who} ${r.where}`.toLowerCase().includes(q))); return rows.map((r) => `<li class="${r.id === st.hit ? "hit" : ""}" id="src-${esc(r.id)}"><div><b>${r.tool}</b><small>${esc(r.where)}</small><small>${short(r.at.slice(0, 10))}, ${clock(r.at)}</small></div><div><small>${esc(r.who)}</small>${esc(r.text)}</div><div>${r.flags.length ? r.flags.map((i) => { const f = flag(i); return f ? `<button class="link" data-flag="${esc(i)}">${esc(f.title)}</button>` : ""; }).join("<br>") : r.noticed.length ? `<small>Noticed: ${esc(r.noticed.join(", ").toLowerCase())}</small>` : "<small>Nothing to act on</small>"}</div></li>`).join("") || "<li>Nothing matches.</li>"; }
+  const PF = Portfolio(BRAIN.portfolio, { esc, short, date, days: D, redraw: () => { const y = scrollY; render(); scrollTo(0, y); }, go: (n) => go(n), toast });
   const V = {
+    portfolio() { return PF.view(st.d); },
     today() {
       const x = day(), fs = x.findings, need = fs.filter((f) => f.interrupt), rest = fs.filter((f) => !f.interrupt);
       const srcs = `<div class="srcs" aria-label="Where this comes from">${x.feeds.map((q) => `<a href="#inputs" data-tool="${q.tool}"><span class="dotk ${q.stale ? "old" : ""}"></span>${q.tool} <b>${q.stale ? "out of date" : q.read}</b></a>`).join("")}</div>`;
@@ -115,11 +119,11 @@ const x2 = day(), nums = { today: n, meetings: x2.upcoming.length, decide: x2.br
   function voice(t) { t = t.replace(/"[^"]*"/g, ""); const out = []; for (const m of t.matchAll(/\b(?:is|are|was|were|be|been|being)\s+(\w{3,}ed|done|made|sent|given|taken|written|told)\b/gi)) if (!["blocked", "supposed", "excited", "worried", "done", "needed", "approved"].includes(m[1].toLowerCase())) out.push(`Passive: "${m[0]}". Who did it?`); if (t.includes("—")) out.push("No em dashes."); for (const w of ["synergy", "leverage", "circle back", "deep dive", "utilize", "going forward", "alignment", "touch base", "critical", "urgent", "unfortunately"]) if (new RegExp(`\\b${w}\\b`, "i").test(t)) out.push(`I wouldn't say "${w}".`); for (const s of t.split(/(?<=[.!?:])\s+|\n/)) if (s.split(/\s+/).length > 25) out.push(`Too long: "${s.slice(0, 36)}..."`); return out; }
   const voiceHtml = (v) => (v.length ? `<ul class="plain">${v.map((q) => `<li>${esc(q)}</li>`).join("")}</ul>` : '<p><em class="tag ok">Yes</em>Active, short, and no buzzwords. Edit the draft to test me.</p>');
 
-  function render(focus) { deck(); $("view").innerHTML = V[st.view](); if (focus) { $("view").focus({ preventScroll: true }); } }
-  const go = (n) => { st.d = Math.max(0, Math.min(D.length - 1, n)); st.sel = null; render(); };
+  function render(focus) { if (st.view !== "portfolio") PF.stop(); deck(); $("view").innerHTML = V[st.view](); if (focus) { $("view").focus({ preventScroll: true }); } }
+  const go = (n) => { PF.stop(); st.d = Math.max(0, Math.min(D.length - 1, n)); st.sel = null; render(); };
   const copy = async (t) => { try { await navigator.clipboard.writeText(t); toast("Copied. You send it."); } catch { toast("Couldn't copy. Select the text instead."); } };
   document.addEventListener("click", (e) => {
-    const b = e.target.closest("button"); if (!b) return;
+    const b = e.target.closest("button"); if (!b || PF.click(b, st.d)) return;
     if (b.dataset.sel) { st.sel = b.dataset.sel; const y = scrollY; render(); scrollTo(0, y); document.querySelector(`[data-sel="${CSS.escape(st.sel)}"]`)?.focus({ preventScroll: true }); if (innerWidth <= 800) document.querySelector(".panel.sticky").scrollIntoView({ block: "start" }); }
     else if ("pick" in b.dataset) { st.pick = b.dataset.pick || null; st.pickDay = st.d; render(); toast(st.pick ? "Got it. I rewrote the updates." : "Okay, back to undecided."); }
     else if (b.dataset.ask) { st.ans = answer(b.dataset.ask); render(); }
@@ -136,6 +140,6 @@ const x2 = day(), nums = { today: n, meetings: x2.upcoming.length, decide: x2.br
   document.addEventListener("change", (e) => { if (e.target.id === "tool") { st.tool = e.target.value; $("feed").innerHTML = feedRows(); } });
   document.addEventListener("input", (e) => { if (e.target.id === "q") { st.q = e.target.value; $("feed").innerHTML = feedRows(); } if (e.target.id === "draft") { st.edits[e.target.dataset.key] = e.target.value; $("voice").innerHTML = voiceHtml(voice(e.target.value)); } });
   $("day").innerHTML = D.map((x, i) => `<option value="${i}">${long(x.day)}</option>`).join(""); $("day").onchange = (e) => go(+e.target.value);
-  const route = () => { const v = location.hash.slice(1); st.view = VIEWS[v] ? v : "today"; render(true); scrollTo(0, 0); };
+  const route = () => { const v = location.hash.slice(1); st.view = VIEWS[v] ? v : "portfolio"; render(true); scrollTo(0, 0); };
   addEventListener("hashchange", route); route();
 })();
