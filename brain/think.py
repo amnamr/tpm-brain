@@ -5,7 +5,7 @@ import json
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import days, forecast, load, reader, spot, weigh, write
+from . import days, forecast, load, meetings, people, reader, sources, spot, weigh, write
 
 
 def key(folder: Path) -> list[dict]:
@@ -37,7 +37,15 @@ def snapshot(now: datetime, folder: Path = load.SAMPLE, read=reader.read, picked
     changes = {"new": [f for f in found if f["id"] not in old], "closed": [f for i, f in old.items() if i not in {x["id"] for x in found}],
                "worse": [f for f in found if f["id"] in old and rank[f["level"]] > rank[old[f["id"]]["level"]]], "better": [f for f in found if f["id"] in old and rank[f["level"]] < rank[old[f["id"]]["level"]]]}
     decisions = [{"on": c["at"].date(), "what": c["quote"], "where": c["where"], "id": c["source"]} for c in claims if c["kind"] == "decided"]
-    return {"now": now, "program": p, "launch": p["launch"], "likely": likely, "findings": found, "brief": brief, "picked": picked, "changes": changes, "decisions": decisions, "rejected": rejected}
+    owed = spot.promises(p, claims)
+    ends = forecast.finish_dates(p, starts)
+    plan = [{"id": i, "name": x["name"], "needs": x["needs"], "due": x["due"], "likely": ends[i], "days": x["days"], "owner": p["tickets"].get(i, {}).get("owner"), "status": p["tickets"].get(i, {}).get("status", "Todo"), "stuck": any(f["id"] == f"blocked:{i}" for f in found)} for i, x in p["items"].items()]
+    feeds = sources.report(p, claims, found)
+    old_news = {s["tool"] for s in feeds if s["stale"]}
+    for f in found:
+        f["stale"] = sorted({x["tool"] for x in f["proof"]} & old_news)
+    extra = {"feeds": feeds, "feed": sources.feed(p, claims, found), "upcoming": meetings.upcoming(p, found), "recent": meetings.recent(p, claims), "people": people.view(p, found, claims, owed), "promises": owed, "plan": plan}
+    return {**extra, "now": now, "program": p, "launch": p["launch"], "likely": likely, "findings": found, "brief": brief, "picked": picked, "changes": changes, "decisions": decisions, "rejected": rejected}
 
 
 def replay(until: datetime, folder: Path = load.SAMPLE, read=reader.read) -> list[dict]:

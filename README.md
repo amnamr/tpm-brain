@@ -1,6 +1,6 @@
 # TPM Brain
 
-My TPM habits, turned into an agent. It spots what doesn't add up, lays out the tradeoffs, and drafts the update. **I make the call.**
+My TPM habits, turned into an agent. It reads my program's messages, tickets, and calendar, spots what doesn't add up, preps my meetings, and lays out the tradeoffs. **I make the call.**
 
 **[Try the demo](https://amnamr.github.io/tpm-brain/)**
 
@@ -16,7 +16,7 @@ A summary gives you four summaries. A good TPM says: **we're going to miss the d
 
 ```mermaid
 flowchart LR
-    A[Slack, email, Linear,<br/>Jira, meeting notes] --> B[Spot what<br/>doesn't match]
+    A[Slack, email, Linear, Jira,<br/>meeting notes, calendar] --> B[Spot what<br/>doesn't match]
     B --> C[See what<br/>else slips]
     C --> D[Lay out<br/>the tradeoffs]
     D --> E{I decide}
@@ -32,7 +32,19 @@ flowchart LR
 | Log a decision people made | Approve a message | Change a ticket |
 | Draft a follow-up | | Delete anything |
 
-Every flag links to the message or ticket behind it. If a quote isn't word for word in the source, the flag gets thrown out.
+## It shows its work
+
+![The inputs page, showing what it reads, what it skips, and when each source last synced](docs/images/inputs.png)
+
+- **Every flag links to its source.** If a quote isn't word for word in the original, the flag gets thrown out.
+- **It knows when it's out of date.** If Jira stops syncing, it warns you before you act on a Jira flag.
+- **It says "I don't know."** Ask it something nobody's written down, and it won't guess.
+
+## It gets me ready for meetings
+
+![The meetings page, with what to ask and which meetings clash](docs/images/meetings.png)
+
+It tells me what to raise and with whom. It also notices when meetings clash, when one could be skipped, and when the person who owns the work isn't invited.
 
 ## Same news, different reader
 
@@ -57,13 +69,13 @@ Four things skip the line: the launch date is in danger, there's a privacy, lega
 
 ## How well it works
 
-I hid 15 problems and some decoys in a made-up AI launch, then let it read along one day at a time.
+I hid 18 problems and some decoys in a made-up AI launch, then let it read along one day at a time.
 
 | | Score |
 |---|---|
-| Hidden problems caught | 13 of 15 |
-| Caught the same day | 13 of 13 |
-| Flags that were on the list | 13 of 14 |
+| Hidden problems caught | 16 of 18 |
+| Caught the same day | 16 of 16 |
+| Flags that were on the list | 16 of 17 |
 | Drafts that pass my voice check | all of them |
 
 It missed two: an engineer being sarcastic, and two teams who each thought the other was doing the training. Those are the ones a person catches by knowing people. The other flag was a real blocker that cleared up a day later.
@@ -90,17 +102,30 @@ git clone https://github.com/amnamr/tpm-brain && cd tpm-brain
 python3 -m brain today
 python3 -m brain decide cut "The date matters more than this feature"
 python3 -m brain --now 2026-10-22T16:30 today     # skip ahead
+python3 -m brain ask "Will we launch on time?"
+python3 -m brain meetings
 python3 -m evals.run                               # see the scores
 ```
 
-To use your own program, export it into a folder that looks like [`program/`](program/), then add `--folder your-folder`. To put it on a schedule, run `python3 -m brain --folder your-folder tick` every 15 minutes with cron.
+To use your own program, import the exports you already have:
+
+```bash
+python3 -m brain import private/my-program --slack slack-export/ --jira jira.csv --linear linear.csv --email mail.mbox --calendar cal.ics --notes notes/
+```
+
+Fill in `plan.json` and `people.json`, then add `--folder private/my-program` to any command. Git ignores everything in `private/`. Check your company's rules before you export anything from work. To put it on a schedule, run `python3 -m brain --folder private/my-program tick` every 15 minutes with cron.
 
 ## What's next
 
-- [x] **V1:** reads exports, spots conflicts, weighs options, drafts, and keeps score
+- [x] **V1:** spots conflicts, weighs options, drafts, and keeps score
+- [x] **V2:** shows its sources, preps meetings, tracks promises, answers questions, and imports real exports
 - [ ] **Live Slack, Linear, and Jira**, starting read-only
 - [ ] **Reading with Claude.** It's built (`--claude`), but it hasn't proven it beats the rules yet
+- [ ] **More than one program**, rolled up into one view
+- [ ] **"Have we seen this before?"** Lessons it can bring back on the next program
 - [ ] **A launch go/no-go page**
 - [ ] **Learning from my edits** to the drafts
+
+Some ideas, like answering with sources and never guessing, came from [tpm-chiefofstaff](https://github.com/praveenpatri/tpm-chiefofstaff) by Praveen Patri. The code here is separate.
 
 I set the direction and the decisions, and Claude wrote the code. [MIT license](LICENSE), with the [font under the OFL](site/fonts/OFL.txt).

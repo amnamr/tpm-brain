@@ -5,7 +5,7 @@ from . import days
 
 FIX = {"blocked": ("{owner}, can you update the ticket and tell me what you need?", "update the ticket for {name}"), "late": ("{owner} will ask the vendor for a firm date today.", "ask the vendor for a firm date"),
        "no_owner": ("I'll find an owner today.", "find an owner"), "moved": ("I'll ask {owner} why it moved.", "tell me why the date moved"), "scope": ("I'll ask {owner} to pause it until we agree.", "pause it until we agree"),
-       "wrong_launch": ("{owner}, please send a quick correction.", "correct the date"), "question": ("I'll get Dana an answer today.", "answer Dana"), "decision": ("I'll send Dana the options now.", "get a decision")}
+       "wrong_launch": ("{owner}, please send a quick correction.", "correct the date"), "question": ("I'll get Dana an answer today.", "answer Dana"), "promise": ("I'll check in with {owner} today.", "share what you promised"), "decision": ("I'll send Dana the options now.", "get a decision")}
 
 
 def plan_for(f: dict) -> str:
@@ -13,7 +13,7 @@ def plan_for(f: dict) -> str:
 
 
 def label(f: dict) -> str:
-    return f["name"] if f["name"] and f["kind"] not in ("no_owner", "question", "decision", "wrong_launch") else f["title"]
+    return f["name"] if f["name"] and f["kind"] not in ("no_owner", "question", "decision", "wrong_launch", "promise") else f["title"]
 
 
 def director(s: dict) -> str:
@@ -97,7 +97,7 @@ def nudges(s: dict) -> list[dict]:
     out = []
     for f in s["findings"]:
         o = f.get("owner")
-        if not o or f["kind"] not in ("blocked", "late", "moved", "wrong_launch", "scope"):
+        if not o or f["kind"] not in ("blocked", "late", "moved", "wrong_launch", "scope", "promise"):
             continue
         if any(x["to"] == o and x["item"] == f["item"] for x in out):
             continue
@@ -107,6 +107,8 @@ def nudges(s: dict) -> list[dict]:
             text = f"Hey {o}, sounds like {f['name'].lower()} is stuck, but the ticket says {f['proof'][0]['quote'].split(': ')[1].split(',')[0].lower()}. What do you need? I can help clear it."
         elif f["kind"] == "moved":
             text = f"Hey {o}, I noticed {f['name'].lower()} moved. Totally fine if it had to. Can you tell me why, so I can check what else it touches?"
+        elif f["kind"] == "promise":
+            text = f"Hey {o}, how's this one going? \"{f['proof'][0]['quote']}\" If the date changed, that's fine. I just want to plan around it."
         elif f["kind"] == "scope":
             text = f"Hey {o}, can you pause \"{f['name']}\" for now? I want to check it doesn't eat into testing. I'll get you an answer this week."
         else:

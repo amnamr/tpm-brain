@@ -21,11 +21,20 @@ That's how I do it. Nobody likes being chased in a channel, and "this moves laun
 ### Only four things can interrupt
 If everything's urgent, people stop reading. Everything else waits for its slot.
 
+### It says when it's out of date
+A wrong answer from stale data looks exactly like a right one. So each source shows when it last synced, and flags that rely on an old one say so.
+
+### It doesn't read everything
+No direct messages, 1:1 notes, or personal calendar. People need places to think out loud. An agent that reads those would make everyone more careful and less honest, and then it'd know less.
+
+### The people page isn't a scoreboard
+It shows who's stuck and who's carrying a lot, so I know who to help. There's no ranking and no score.
+
 ## How much to trust the score
 
-13 of 15 sounds good. Here's why to be careful:
+16 of 18 sounds good. Here's why to be careful:
 
 - **The test isn't independent.** Claude and I wrote the story, the answers, and the rules. A program it's never seen would be harder.
-- **It's one small program.** Eighteen Slack messages, not eighteen thousand.
+- **It's one small program.** About twenty Slack messages, not eighteen thousand.
 - **The messages are tidy.** Real ones have typos, threads, and inside jokes.
 - **The real test is usefulness.** Did I act on the flag? Did it save the date? I can't know that until I run it on something real.

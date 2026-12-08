@@ -1,0 +1,263 @@
+[
+ {
+  "id": "C1",
+  "title": "Kickoff",
+  "start": "2026-10-05T09:30",
+  "end": "2026-10-05T10:00",
+  "people": [
+   "Marcus",
+   "Priya",
+   "Sam",
+   "Lucia",
+   "Ben",
+   "Dana",
+   "Noor",
+   "Ravi"
+  ],
+  "about": [
+   "GO"
+  ],
+  "goal": "Agree on the plan",
+  "notes": "M1"
+ },
+ {
+  "id": "C2",
+  "title": "Weekly sync",
+  "start": "2026-10-08T10:30",
+  "end": "2026-10-08T11:00",
+  "people": [
+   "Marcus",
+   "Priya",
+   "Sam",
+   "Lucia",
+   "Ben"
+  ],
+  "about": [
+   "SPR-1",
+   "SPR-2",
+   "SPR-3",
+   "SPR-4",
+   "SPR-5",
+   "OPS-2"
+  ],
+  "goal": "Clear what's stuck",
+  "notes": "M2"
+ },
+ {
+  "id": "C6",
+  "title": "1:1 with Dana",
+  "start": "2026-10-09T09:00",
+  "end": "2026-10-09T09:30",
+  "people": [
+   "Dana"
+  ],
+  "about": [
+   "GO"
+  ],
+  "goal": "No surprises"
+ },
+ {
+  "id": "C3",
+  "title": "Weekly sync",
+  "start": "2026-10-15T10:30",
+  "end": "2026-10-15T11:00",
+  "people": [
+   "Marcus",
+   "Priya",
+   "Sam",
+   "Lucia",
+   "Ben"
+  ],
+  "about": [
+   "SPR-1",
+   "SPR-2",
+   "SPR-3",
+   "SPR-4",
+   "SPR-5",
+   "OPS-2"
+  ],
+  "goal": "Clear what's stuck",
+  "notes": "M3"
+ },
+ {
+  "id": "C7",
+  "title": "1:1 with Dana",
+  "start": "2026-10-16T09:00",
+  "end": "2026-10-16T09:30",
+  "people": [
+   "Dana"
+  ],
+  "about": [
+   "GO"
+  ],
+  "goal": "No surprises"
+ },
+ {
+  "id": "C9",
+  "title": "Larkline call",
+  "start": "2026-10-16T11:00",
+  "end": "2026-10-16T11:30",
+  "people": [
+   "Sam",
+   "Ivy"
+  ],
+  "about": [
+   "SPR-1"
+  ],
+  "goal": "Get a firm date for the API keys"
+ },
+ {
+  "id": "C10",
+  "title": "Design check-in",
+  "start": "2026-10-16T11:15",
+  "end": "2026-10-16T11:45",
+  "people": [
+   "Lucia"
+  ],
+  "about": [
+   "SPR-4"
+  ],
+  "goal": "Go over final designs"
+ },
+ {
+  "id": "C11",
+  "title": "Launch planning",
+  "start": "2026-10-19T11:00",
+  "end": "2026-10-19T11:45",
+  "people": [
+   "Dana",
+   "Marcus",
+   "Ben",
+   "Ravi"
+  ],
+  "about": [
+   "GO"
+  ],
+  "goal": "Agree on launch week",
+  "notes": "M4"
+ },
+ {
+  "id": "C12",
+  "title": "Privacy review prep",
+  "start": "2026-10-20T14:00",
+  "end": "2026-10-20T14:30",
+  "people": [
+   "Priya"
+  ],
+  "about": [
+   "OPS-1"
+  ],
+  "goal": "Get everything ready for privacy"
+ },
+ {
+  "id": "C13",
+  "title": "Support training run-through",
+  "start": "2026-10-21T15:00",
+  "end": "2026-10-21T15:45",
+  "people": [
+   "Ben"
+  ],
+  "about": [
+   "OPS-2"
+  ],
+  "goal": "Practice before the real thing"
+ },
+ {
+  "id": "C4",
+  "title": "Weekly sync",
+  "start": "2026-10-22T10:30",
+  "end": "2026-10-22T11:00",
+  "people": [
+   "Marcus",
+   "Priya",
+   "Sam",
+   "Lucia",
+   "Ben"
+  ],
+  "about": [
+   "SPR-1",
+   "SPR-2",
+   "SPR-3",
+   "SPR-4",
+   "SPR-5",
+   "OPS-2"
+  ],
+  "goal": "Clear what's stuck",
+  "notes": "M5"
+ },
+ {
+  "id": "C8",
+  "title": "1:1 with Dana",
+  "start": "2026-10-23T09:00",
+  "end": "2026-10-23T09:30",
+  "people": [
+   "Dana"
+  ],
+  "about": [
+   "GO"
+  ],
+  "goal": "No surprises"
+ },
+ {
+  "id": "C14",
+  "title": "Launch readiness",
+  "start": "2026-10-26T13:00",
+  "end": "2026-10-26T14:00",
+  "people": [
+   "Marcus",
+   "Priya",
+   "Sam",
+   "Lucia",
+   "Ben",
+   "Dana",
+   "Noor",
+   "Ravi"
+  ],
+  "about": [
+   "GO",
+   "SPR-5",
+   "OPS-1",
+   "OPS-2",
+   "OPS-3"
+  ],
+  "goal": "Are we ready?"
+ },
+ {
+  "id": "C5",
+  "title": "Weekly sync",
+  "start": "2026-10-29T10:30",
+  "end": "2026-10-29T11:00",
+  "people": [
+   "Marcus",
+   "Priya",
+   "Sam",
+   "Lucia",
+   "Ben"
+  ],
+  "about": [
+   "SPR-1",
+   "SPR-2",
+   "SPR-3",
+   "SPR-4",
+   "SPR-5",
+   "OPS-2"
+  ],
+  "goal": "Clear what's stuck"
+ },
+ {
+  "id": "C15",
+  "title": "Go or no-go",
+  "start": "2026-10-29T15:00",
+  "end": "2026-10-29T15:30",
+  "people": [
+   "Dana",
+   "Marcus",
+   "Noor",
+   "Ben"
+  ],
+  "about": [
+   "GO"
+  ],
+  "goal": "Decide if we launch"
+ }
+]

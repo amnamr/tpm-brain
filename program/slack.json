@@ -57,6 +57,13 @@
   "text": "Order lookup code is ready. I just need the api keys to test it."
  },
  {
+  "id": "S30",
+  "at": "2026-10-12T10:20",
+  "who": "Lucia",
+  "where": "#sprout",
+  "text": "I'll send the final designs by Wednesday."
+ },
+ {
   "id": "S9",
   "at": "2026-10-13T11:30",
   "who": "Sam",
@@ -69,6 +76,13 @@
   "who": "Dana",
   "where": "#sprout-leads",
   "text": "What happens if Sprout tells someone a toxic plant is safe for their cat?"
+ },
+ {
+  "id": "S31",
+  "at": "2026-10-14T14:30",
+  "who": "Lucia",
+  "where": "#sprout",
+  "text": "Final designs sent!"
  },
  {
   "id": "S11",
@@ -90,6 +104,13 @@
   "who": "Marcus",
   "where": "#sprout",
   "text": "Handoff needs two more days, so I moved it like we agreed in yesterday's sync."
+ },
+ {
+  "id": "S32",
+  "at": "2026-10-16T13:00",
+  "who": "Ben",
+  "where": "#sprout",
+  "text": "I'll share the support training deck by Tuesday."
  },
  {
   "id": "S14",

@@ -6,7 +6,7 @@ import sys
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import claude_reader, days, load, reader, schedule, think, voice, write
+from . import ask, claude_reader, days, imports, load, reader, schedule, think, voice, write
 from .memory import Memory
 
 
@@ -49,6 +49,13 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--memory", type=Path, default=load.ROOT / "out" / "memory.json")
     ap.add_argument("--claude", action="store_true", help="read messages with Claude (sends them to the API)")
     sub = ap.add_subparsers(dest="cmd", required=True)
+    im = sub.add_parser("import", help="turn real exports into a program folder")
+    im.add_argument("dest", type=Path)
+    for x in ("slack", "jira", "linear", "email", "calendar", "notes"):
+        im.add_argument(f"--{x}", type=Path)
+    sub.add_parser("ask", help="ask a question").add_argument("question")
+    sub.add_parser("meetings", help="get ready for what's coming up")
+    sub.add_parser("sources", help="where everything came from")
     sub.add_parser("today", help="what matters right now")
     sub.add_parser("tick", help="run whatever the schedule says is due")
     sub.add_parser("drafts", help="drafts waiting for you")
@@ -61,7 +68,21 @@ def main(argv: list[str] | None = None) -> int:
     now = a.now or (datetime(2026, 10, 15, 16, 30) if sample else datetime.now())
     read, mem = (claude_reader.read if a.claude else reader.read), Memory(a.memory)
     try:
-        if a.cmd == "today":
+        if a.cmd == "import":
+            for k, v in imports.run(a.dest, slack=a.slack, jira=a.jira, linear=a.linear, email=a.email, calendar=a.calendar, meetings=a.notes).items():
+                print(f"{k}: {v}")
+            print(f"Now fill in {a.dest}/plan.json and people.json, then run: python -m brain --folder {a.dest} today")
+        elif a.cmd == "ask":
+            r = ask.ask(a.question, think.snapshot(now, a.folder, read))
+            print(r["answer"] + "".join(f"\n  [{x['tool']}] {x['who']}: {x['quote']}" for x in r["sources"]))
+        elif a.cmd == "meetings":
+            for m in think.snapshot(now, a.folder, read)["upcoming"]:
+                print(f"{m['start']:%a %b %d, %H:%M}  {m['title']} with {', '.join(m['people'])}")
+                print("".join(f"    ! {w}\n" for w in m["warn"]) + "".join(f"    - {x}\n" for x in m["asks"]))
+        elif a.cmd == "sources":
+            for x in think.snapshot(now, a.folder, read)["feeds"]:
+                print(f"{x['tool']:14} read {x['read']:>3}, behind {x['flags']} flags{', OUT OF DATE since ' + format(x['synced'], '%b %d %H:%M') if x['stale'] else ''}")
+        elif a.cmd == "today":
             s = think.snapshot(now, a.folder, read)
             print(f"{s['program']['name']} on {days.say(now.date())}. Planned launch {days.short(s['launch'])}, likely {days.short(s['likely'])}.\n")
             print(write.morning(s))

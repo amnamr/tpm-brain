@@ -15,6 +15,8 @@ NOBODY = re.compile(r"\b(someone|somebody) (needs? to|should|has to)\b|\bno one 
 TAKEN = re.compile(r"\bI('ll| can| will) (take|do|write|own|grab)|\bI've got (it|this)|\bon it\b", re.I)
 DECIDED = re.compile(r"\b(decided to|agreed to|approved)\b", re.I)
 CHOOSE = re.compile(r"\b(needs? to|has to|must) (pick|choose|decide|approve|sign off)", re.I)
+PROMISE = re.compile(r"\b(?:I'll|I will|[Ww]e'll|([A-Z][a-z]+) will) (?!be\b|not\b)\w+", re.M)
+KEPT = re.compile(r"\b(sent|shared|done|finished|posted|shipped)\b", re.I)
 SENSITIVE = re.compile(r"\bprivacy|\blegal\b|\bsafety\b|\btoxic\b|\bunsafe\b|\bretention\b|\bpersonal data|\bharm", re.I)
 TICKET = re.compile(r"\b[A-Z]{2,5}-\d+\b")
 
@@ -59,6 +61,11 @@ def read(p: dict) -> list[dict]:
                 out.append(claim(kind, m, s, item, when))
             if when and item and m["tool"] == "Email" and p["people"].get(m["who"], {}).get("kind") == "vendor":
                 out.append(claim("promised", m, s, item, when))
+            m_p = PROMISE.search(s)
+            if when and m_p:
+                who = m_p.group(1) if m_p.group(1) in p["people"] else m["who"] if not m_p.group(1) else None
+                if who in p["people"]:
+                    out.append({**claim("promise", m, s, item, when), "by": who})
             if when and re.search(r"\blaunch\b", s, re.I) and "choose" not in classify(s, True) and "decided" not in classify(s, True):
                 out.append(claim("launch_date", m, s, "GO", when))
             if s.endswith("?") and p["people"].get(m["who"], {}).get("kind") == "leader":
@@ -83,5 +90,8 @@ def trust(claims: list[dict], p: dict) -> tuple[list[dict], list[str]]:
             bad.append(f"{c['kind']}: {c['item']} doesn't exist")
         else:
             # the source decides who said it, when and where. The reader only gets to point
+            if c["kind"] == "promise" and (c.get("by") not in p["people"] or not c.get("when")):
+                bad.append("promise: no person or date")
+                continue
             good.append({**c, "who": src["who"], "at": src["at"], "where": src["where"], "tool": src["tool"], "sensitive": bool(SENSITIVE.search(src["text"]))})
     return good, bad

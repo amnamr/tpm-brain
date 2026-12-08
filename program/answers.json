@@ -89,6 +89,24 @@
    "about": "SPR-5",
    "from": "2026-10-21",
    "what": "Marcus is joking, but he's saying the testing plan won't work"
+  },
+  {
+   "kind": "promise",
+   "about": "E1",
+   "what": "The vendor missed the date it promised",
+   "from": "2026-10-13"
+  },
+  {
+   "kind": "promise",
+   "about": "S32",
+   "what": "Ben promised the training deck by Tuesday",
+   "from": "2026-10-21"
+  },
+  {
+   "kind": "promise",
+   "about": "M4",
+   "what": "Marcus promised the rollback plan by October 21",
+   "from": "2026-10-22"
   }
  ]
 }

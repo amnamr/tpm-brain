@@ -6,7 +6,7 @@ from datetime import datetime, time, timedelta
 from . import days, forecast, reader
 
 TITLES = {"blocked": "Says on track, but it's stuck", "late": "Won't make its date", "no_owner": "Nobody owns this", "moved": "Date moved quietly", "scope": "Added without approval",
-          "wrong_launch": "Someone has the wrong launch date", "question": "A leader is waiting for an answer", "decision": "Decision due soon"}
+          "wrong_launch": "Someone has the wrong launch date", "question": "A leader is waiting for an answer", "decision": "Decision due soon", "promise": "A promise came due"}
 
 
 def name(p: dict, i: str | None) -> str:
@@ -31,6 +31,18 @@ def lateness(claims: list[dict], p: dict) -> dict:
         if c["kind"] == "promised" and c["item"] in p["items"]:
             newest[c["item"]] = c
     return {i: c for i, c in newest.items() if days.shift(c["when"], p["items"][i]["days"]) > p["items"][i]["due"]}
+
+
+def promises(p: dict, claims: list[dict]) -> list[dict]:
+    """Everything someone said they'd do by a date. A newer promise about the same work replaces the old one."""
+    out = []
+    mine = [c for c in claims if c["kind"] == "promise"]
+    for c in mine:
+        newer = any(x["item"] and x["item"] == c["item"] and x["at"] > c["at"] and x.get("when") and x["who"] == c["who"] for x in claims if x["kind"] in ("promise", "promised"))
+        done = any(m["who"] == c["by"] and m["at"] > c["at"] and reader.KEPT.search(m["text"]) for m in p["messages"])
+        state = "Replaced" if newer else "Kept" if done else "Overdue" if c["when"] < p["now"].date() else "Open"
+        out.append({"who": c["by"], "what": c["quote"], "by": c["when"], "state": state, "where": c["where"], "tool": c["tool"], "claim": c})
+    return out
 
 
 def spot(p: dict, claims: list[dict]) -> list[dict]:
@@ -88,6 +100,11 @@ def spot(p: dict, claims: list[dict]) -> list[dict]:
             picked = any(d["kind"] == "decided" and d["at"] > c["at"] and d["who"] in (c["who"], "Notes") and d["item"] and d["item"] == c["item"] for d in claims)
             if timedelta() <= left <= timedelta(hours=26) and not picked:
                 add("decision", c["source"], c["item"], f"Due {days.say(c['when'])}. {c['quote']}", [evidence(c)], c["sensitive"])
+
+    for q in promises(p, claims):
+        if q["state"] == "Overdue":
+            c = q["claim"]
+            add("promise", c["source"], c["item"], f"{q['who']} said this would happen by {days.short(c['when'])}, and I don't see it yet.", [evidence(c)], c["sensitive"], owner=q["who"])
 
     starts = {i: c["when"] for i, c in late.items() if any(f["id"] == f"late:{i}" for f in found)}
     for f in found:

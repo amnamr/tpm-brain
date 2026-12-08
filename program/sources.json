@@ -1,0 +1,44 @@
+[
+ {
+  "tool": "Slack",
+  "reads": "#sprout, #sprout-leads, #random",
+  "skips": "Direct messages",
+  "why": "What people really think"
+ },
+ {
+  "tool": "Email",
+  "reads": "Threads with Larkline, press, and privacy",
+  "skips": "Everything else in the inbox",
+  "why": "What outsiders promised"
+ },
+ {
+  "tool": "Linear",
+  "reads": "Sprout project",
+  "skips": "Other teams' projects",
+  "why": "What engineering says is true"
+ },
+ {
+  "tool": "Jira",
+  "reads": "Sprout launch board",
+  "skips": "Other boards",
+  "why": "What support, privacy, and marketing say is true",
+  "gaps": [
+   [
+    "2026-10-20T16:00",
+    "2026-10-22T09:00"
+   ]
+  ]
+ },
+ {
+  "tool": "Meeting notes",
+  "reads": "Sprout meetings",
+  "skips": "1:1s and recordings",
+  "why": "What we agreed to"
+ },
+ {
+  "tool": "Calendar",
+  "reads": "Sprout meetings",
+  "skips": "Personal events",
+  "why": "Who I'm about to talk to"
+ }
+]

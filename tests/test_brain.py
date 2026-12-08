@@ -4,8 +4,9 @@ from types import SimpleNamespace as NS
 
 import pytest
 
-from brain import claude_reader, cli, days, export, forecast, load, reader, schedule, spot, think, voice, weigh, write
+from brain import ask, claude_reader, cli, days, export, forecast, imports, load, meetings, reader, schedule, spot, think, voice, weigh, write
 from brain.memory import Memory, allowed
+from brain.sources import last_sync
 from evals import run as evals
 
 
@@ -237,3 +238,145 @@ def test_replay_matches_a_fresh_look():
     last = think.replay(at(23))[-1]
     assert {f["id"] for f in last["findings"]} == ids(23)
     assert timedelta(0) <= at(23) - last["now"]
+
+
+# ---------- where things come from ----------
+
+def test_a_dropped_connection_is_noticed_and_hides_what_it_missed(tmp_path):
+    jira = next(x for x in think.snapshot(at(21))["feeds"] if x["tool"] == "Jira")
+    assert jira["stale"] and jira["synced"] == at(20, 16, 0)
+    assert not next(x for x in think.snapshot(at(22))["feeds"] if x["tool"] == "Jira")["stale"]
+    f = next(x for x in think.snapshot(at(21))["findings"] if x["id"] == "moved:OPS-1")
+    assert f["stale"] == ["Jira"]
+    for p in load.SAMPLE.glob("*.json"):
+        (tmp_path / p.name).write_text(p.read_text())
+    t = json.loads((tmp_path / "jira.json").read_text())
+    t[1]["log"].append({"at": "2026-10-21T10:00", "field": "status", "to": "Done"})
+    (tmp_path / "jira.json").write_text(json.dumps(t))
+    assert load.program(at(21), tmp_path)["tickets"]["OPS-2"]["status"] == "Todo"      # Jira was down, so it can't know yet
+    assert load.program(at(22), tmp_path)["tickets"]["OPS-2"]["status"] == "Done"
+
+
+def test_sync_time_without_a_gap():
+    assert last_sync({"tool": "Slack"}, at(15, 16, 37)) == at(15, 16, 30)
+
+
+def test_every_flag_can_be_traced_to_something_read():
+    for d in range(5, 24):
+        s = think.snapshot(at(d))
+        read = {r["id"] for r in s["feed"]}
+        assert all(x["id"] in read for f in s["findings"] for x in f["proof"])
+
+
+# ---------- meetings and promises ----------
+
+def meeting(d, title):
+    return next(m for m in think.snapshot(at(d))["upcoming"] if m["title"] == title)
+
+
+def test_meeting_warnings():
+    assert "Clashes with Design check-in" in meeting(15, "Larkline call")["warn"]
+    assert any("skip" in w for w in meeting(15, "Design check-in")["warn"])
+    assert "Noor owns this and isn't invited" in meeting(15, "Privacy review prep")["warn"]
+
+
+def test_meeting_prep_is_about_the_meeting():
+    asks = " ".join(meeting(15, "Larkline call")["asks"])
+    assert "order lookup" in asks and "privacy" not in asks
+    assert "toxic" in " ".join(meeting(15, "1:1 with Dana")["asks"])
+
+
+def test_only_upcoming_meetings():
+    s = think.snapshot(at(15))
+    assert all(s["now"] < m["start"] <= s["now"] + timedelta(days=7) for m in s["upcoming"])
+    assert s["recent"][0]["title"] == "Weekly sync" and s["recent"][0]["decided"]
+
+
+def test_back_to_back_is_not_a_clash():
+    p = load.program(at(15))
+    a, b = ({"id": x, "title": x, "start": at(16, h, 0), "end": at(16, h + 1, 0), "people": ["Sam"], "about": ["SPR-1"], "goal": ""} for x, h in (("a", 9), ("b", 10)))
+    assert not any("Clash" in w for w in meetings.prep(a, [a, b], [], p)["warn"])
+
+
+def test_promises():
+    def state(d, src):
+        s = think.snapshot(at(d))
+        return next(q["state"] for q in s["promises"] if q["claim"]["source"] == src)
+    assert state(12, "S30") == "Open" and state(14, "S30") == "Kept"
+    assert state(20, "S32") == "Open" and state(21, "S32") == "Overdue"
+    assert state(13, "E1") == "Overdue" and state(14, "E1") == "Replaced"
+
+
+# ---------- asking ----------
+
+@pytest.mark.parametrize("q,want", [("will we launch on time?", "Nov 4"), ("what does sam need", "Sam is working on"), ("who owns the open stuff / has no owner", "retention"), ("how is order lookup going", "On track".lower()), ("what did we decide", "10%")])
+def test_ask(q, want):
+    r = ask.ask(q, think.snapshot(at(15)))
+    assert r["known"] and want in r["answer"]
+
+
+def test_it_says_when_it_doesnt_know():
+    for q in ("what's our budget in Brazil?", "", "who won the hockey game"):
+        r = ask.ask(q, think.snapshot(at(15)))
+        assert not r["known"] and "I don't know" in r["answer"] and not r["sources"]
+
+
+def test_ask_falls_back_to_search():
+    r = ask.ask("donuts", think.snapshot(at(15)))
+    assert r["known"] and "donuts" in r["sources"][0]["quote"]
+
+
+# ---------- real exports ----------
+
+def test_slack_export(tmp_path):
+    (tmp_path / "general").mkdir()
+    (tmp_path / "users.json").write_text(json.dumps([{"id": "U1", "name": "sam", "profile": {"display_name": "Sam"}}]))
+    (tmp_path / "general" / "2026-10-13.json").write_text(json.dumps([
+        {"type": "message", "user": "U1", "text": "Waiting on <@U1> and <https://x.co|the doc>", "ts": "1791900000.000100"},
+        {"type": "message", "user": "U1", "text": "ok", "ts": "1791900100.0", "thread_ts": "1791900000.000100"}, {"type": "message", "subtype": "channel_join", "text": "joined", "ts": "1.0"}]))
+    got = imports.slack(tmp_path)
+    assert len(got) == 2 and got[0]["text"] == "Waiting on Sam and the doc" and got[0]["who"] == "Sam" and got[1]["thread"] == got[0]["id"]
+
+
+@pytest.mark.parametrize("head,row", [("Issue key,Summary,Assignee,Status,Due date,Created", "A-1,Login,Sam,In Progress,16/Oct/26 12:00 AM,05/Oct/26 9:00 AM"), ("ID,Title,Assignee,Status,Due Date,Created", "A-1,Login,Sam,In Progress,2026-10-16,2026-10-05T09:00:00Z")])
+def test_tracker_csv(tmp_path, head, row):
+    f = tmp_path / "t.csv"
+    f.write_text(f"{head}\n{row}\n,,,,,\n")
+    t = imports.tickets(f)
+    assert len(t) == 1 and (t[0]["id"], t[0]["owner"], t[0]["due"]) == ("A-1", "Sam", "2026-10-16")
+
+
+def test_importing_again_notices_a_moved_date(tmp_path):
+    f = tmp_path / "t.csv"
+    head = "ID,Title,Assignee,Status,Due Date\n"
+    f.write_text(head + "A-1,Login,Sam,Doing,2026-10-16\n")
+    first = imports.tickets(f, now=at(5))
+    f.write_text(head + "A-1,Login,Sam,Doing,2026-10-20\n")
+    second = imports.tickets(f, first, at(6))
+    assert second[0]["log"] == [{"at": at(6).isoformat(), "field": "due", "to": "2026-10-20"}]
+    assert imports.tickets(f, second, at(7))[0]["log"] == second[0]["log"]
+
+
+def test_mail_keeps_only_the_new_part(tmp_path):
+    f = tmp_path / "m.mbox"
+    f.write_text("From x Wed Oct 14 15:20:00 2026\nFrom: Ivy <ivy@example.com>\nTo: Sam <sam@example.com>\nDate: Wed, 14 Oct 2026 15:20:00 +0000\nMessage-ID: <1@x>\nContent-Type: text/plain\n\nKeys are ready on October 26.\n\nOn Tue, Oct 13, 2026 Sam wrote:\n> Any news?\n")
+    got = imports.mail(f)
+    assert got[0]["text"] == "Keys are ready on October 26." and got[0]["who"] == "Ivy"
+
+
+def test_calendar_file(tmp_path):
+    f = tmp_path / "c.ics"
+    f.write_text("BEGIN:VCALENDAR\r\nBEGIN:VEVENT\r\nSUMMARY:Sync on SPR-1\r\nDTSTART;TZID=America/Toronto:20261016T110000\r\nDTEND;TZID=America/Toronto:20261016T113000\r\nATTENDEE;CN=Sam;ROLE=REQ:mailto:sam@\r\n example.com\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nSUMMARY:Holiday\r\nDTSTART;VALUE=DATE:20261012\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n")
+    got = imports.calendar(f)
+    assert len(got) == 1 and got[0]["people"] == ["Sam"] and got[0]["about"] == ["SPR-1"] and got[0]["start"] == "2026-10-16T11:00:00"
+
+
+def test_import_then_think(tmp_path):
+    n = tmp_path / "notes"
+    n.mkdir()
+    (n / "2026-10-08 sync.md").write_text("# Sync\n- Someone needs to write the plan.\n")
+    dest = tmp_path / "mine"
+    assert cli.main(["import", str(dest), "--notes", str(n)]) == 0
+    s = think.snapshot(at(9), dest)
+    assert [f["kind"] for f in s["findings"]] == ["no_owner"] and s["brief"] is None
+    assert cli.main(["--folder", str(dest), "--now", "2026-10-09T10:00", "today"]) == 0
